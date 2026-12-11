@@ -86,6 +86,11 @@
       }
     },
     "pending_decision": "I want to review the commission before engineering starts.",
-    "engineering_authorized": false
+    "engineering_authorized": false,
+    "revised_commission": {
+      "url": "https://github.com/chazillas/factory-first-install/blob/ca8f22fed8ce97108983e516455d748447a14742/.factory/outcomes/bed-bottleneck/designer-review/proposed-commission.md",
+      "paper_trial_status": "pending Charles’s approval",
+      "scoring_change_reason": "Requiring a lead to describe the displayed trend would favor the history card. Both groups earn recognition credit for connecting waiting patients to a check of staffed recovery-bed availability. Trend mentions and requests for extra staffing or capacity are scored separately."
+    }
   }
 }
