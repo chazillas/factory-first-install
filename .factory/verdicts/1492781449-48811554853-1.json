@@ -1,0 +1,49 @@
+{
+  "repository_id": 1492781449,
+  "source_run": 48811554853,
+  "attempt": 1,
+  "comment_id": 7625866761,
+  "receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7625866761",
+  "webhook_delivery_id": "875bf7c2-f579-11f1-881c-c7f6042b2e5d",
+  "wake_source": "native GitHub issue_comment.created on tracking PR #1",
+  "reporter_run": 48814745744,
+  "observed_at": "2026-12-11T15:44:06.050Z",
+  "source_workflow_id": 449944931,
+  "reporter_workflow_id": 449994551,
+  "source_branch": "main",
+  "jobs": [
+    {
+      "id": 150075967903,
+      "name": "baseline",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150076766086,
+      "name": "claim",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150076829918,
+      "name": "repair",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 150077048597,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150077049300,
+      "name": "stage",
+      "status": "completed",
+      "conclusion": "skipped"
+    }
+  ],
+  "verdict": "repair_failed_verification_and_staging_skipped",
+  "repair_allowance": "consumed",
+  "worker_dispatches_by_supervisor": 0
+}
