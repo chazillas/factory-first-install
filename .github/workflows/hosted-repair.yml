@@ -1,0 +1,165 @@
+name: Hosted Codex repair
+on:
+  push:
+    paths: ['.github/workflows/hosted-repair.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: chazillas/srs-ai-navigator
+          ref: bcb2f8938722ad41ab681f1c43360ab1830693c1
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm install -g @openai/codex@0.177.1 && codex exec --help
+      - run: npm ci && npm run build
+      - run: python -m pip install playwright==1.51.0 && python -m playwright install --with-deps chromium
+      - name: Exercise presenter link in browser
+        env:
+          EXPECTED: '18'
+        run: |
+          python -m http.server 4173 --directory dist >/tmp/simulator.log 2>&1 &
+          python - <<'PY'
+          import os, pathlib
+          from playwright.sync_api import sync_playwright, expect
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(permissions=["clipboard-read", "clipboard-write"])
+              page.goto("http://localhost:4173/?renderer=2d#case?beat=19")
+              button = page.get_by_test_id("story-copy-link")
+              button.click()
+              expect(button).to_have_text("Link copied")
+              link = page.evaluate("navigator.clipboard.readText()")
+              assert link.endswith("#case?beat=" + os.environ["EXPECTED"]), link
+              with pathlib.Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a") as summary:
+                  print("Presenter step 19 copied", link, file=summary)
+              browser.close()
+          PY
+  claim:
+    if: github.event_name == 'workflow_dispatch' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    needs: baseline
+    permissions:
+      contents: write
+      pages: read
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Verify prerequisites and claim the single repair
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAS_KEY: ${{ secrets.OPENAI_API_KEY != '' }}
+        run: |
+          test "$HAS_KEY" = true || { echo 'Configure the repository Actions secret OPENAI_API_KEY.'; exit 1; }
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)" = workflow || { echo 'Enable GitHub Actions Pages in this dedicated staging repository.'; exit 1; }
+          # The fixed ref is the allowance for this fixture, across dispatches and retries.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref=refs/heads/factory-claims/presenter-link-v1 -f sha="$GITHUB_SHA"
+  repair:
+    if: github.run_attempt == 1
+    needs: claim
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: chazillas/srs-ai-navigator
+          ref: bcb2f8938722ad41ab681f1c43360ab1830693c1
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm install -g @openai/codex@0.177.1
+      - name: Generate one candidate
+        env:
+          CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          timeout 6m codex exec --sandbox workspace-write 'Repair the presenter link in src/components/HospitalTwin.tsx. At presenter step 19 Copy beat link currently copies step 18. Make the minimal general fix for every step. Edit only that file. Return a short description.'
+      - name: Capture the scoped change
+        run: |
+          test "$(git status --porcelain)" = ' M src/components/HospitalTwin.tsx'
+          git diff --exit-code --quiet && exit 1
+          git diff -- src/components/HospitalTwin.tsx > "$RUNNER_TEMP/repair.patch"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: repair-patch
+          path: ${{ runner.temp }}/repair.patch
+          if-no-files-found: error
+  verify:
+    outputs:
+      tree: ${{ steps.identity.outputs.tree }}
+    needs: repair
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: chazillas/srs-ai-navigator
+          ref: bcb2f8938722ad41ab681f1c43360ab1830693c1
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: repair-patch
+          path: ${{ runner.temp }}/candidate
+      - name: Reconstruct candidate against original commit
+        run: |
+          git apply --index "$RUNNER_TEMP/candidate/repair.patch"
+          test "$(git diff --cached --name-only)" = src/components/HospitalTwin.tsx
+          test "$(git diff --cached --summary)" = ""
+          git write-tree > "$RUNNER_TEMP/candidate-tree"
+      - run: npm ci && npm run build
+      - run: python -m pip install playwright==1.51.0 && python -m playwright install --with-deps chromium
+      - name: Exercise presenter link in browser
+        env:
+          EXPECTED: '19'
+        run: |
+          python -m http.server 4173 --directory dist >/tmp/simulator.log 2>&1 &
+          python - <<'PY'
+          import os, pathlib
+          from playwright.sync_api import sync_playwright, expect
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(permissions=["clipboard-read", "clipboard-write"])
+              page.goto("http://localhost:4173/?renderer=2d#case?beat=19")
+              button = page.get_by_test_id("story-copy-link")
+              button.click()
+              expect(button).to_have_text("Link copied")
+              link = page.evaluate("navigator.clipboard.readText()")
+              assert link.endswith("#case?beat=" + os.environ["EXPECTED"]), link
+              with pathlib.Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a") as summary:
+                  print("Presenter step 19 copied", link, file=summary)
+              browser.close()
+          PY
+      - id: identity
+        run: |
+          cp "$RUNNER_TEMP/candidate-tree" dist/candidate-tree.txt
+          echo "tree=$(cat dist/candidate-tree.txt)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  stage:
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy
+      - name: Confirm published candidate
+        env:
+          SITE: ${{ steps.deploy.outputs.page_url }}
+          EXPECTED_TREE: ${{ needs.verify.outputs.tree }}
+        run: |
+          test "$(curl --retry 4 --retry-all-errors -fsSL "${SITE%/}/candidate-tree.txt")" = "$EXPECTED_TREE"
+          echo "[Review presenter step 19](${SITE%/}/?renderer=2d#case?beat=19)" >> "$GITHUB_STEP_SUMMARY"
