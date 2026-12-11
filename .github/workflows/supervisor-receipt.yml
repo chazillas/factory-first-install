@@ -4,9 +4,6 @@ on:
     workflows: ['Hosted Codex repair']
     branches: [main]
     types: [completed]
-  push:
-    branches: [main]
-    paths: ['.github/workflows/supervisor-receipt.yml']
 permissions: {}
 jobs:
   report:
@@ -18,8 +15,8 @@ jobs:
       pull-requests: write
     env:
       GH_TOKEN: ${{ github.token }}
-      SOURCE: ${{ github.event.workflow_run.id || '48811554853' }}
-      ATTEMPT: ${{ github.event.workflow_run.run_attempt || '1' }}
+      SOURCE: ${{ github.event.workflow_run.id }}
+      ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
     steps:
       - name: Verify source and deliver receipt
         shell: bash
@@ -28,16 +25,6 @@ jobs:
           api="repos/$GITHUB_REPOSITORY"
           gh api "$api/actions/runs/$SOURCE/attempts/$ATTEMPT" | jq -e --argjson id "$SOURCE" --argjson a "$ATTEMPT" '.id==$id and .run_attempt==$a and .repository.id==1492781449 and .path==".github/workflows/hosted-repair.yml" and .head_branch=="main" and .status=="completed"' >/dev/null
           kind=completion
-          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
-            [[ "$GITHUB_RUN_ATTEMPT" == 1 ]]
-            kind=delayed-duplicate-test
-            gh api "$api/actions/workflows/hosted-repair.yml/runs" --paginate --jq '.workflow_runs[] | [.id,.run_attempt,.status] | @tsv' >> "$GITHUB_STEP_SUMMARY"
-            sleep 600
-          fi
           body=$(printf 'FACTORY_RECEIPT_V1\nrepository_id=1492781449\nsource_run=%s\nattempt=%s\nreporter_run=%s\nkind=%s' "$SOURCE" "$ATTEMPT" "$GITHUB_RUN_ID" "$kind")
           post() { gh api --method POST "$api/issues/1/comments" -f body="$body" --jq .html_url >> "$GITHUB_STEP_SUMMARY"; }
           post
-          if [[ "$kind" == delayed-duplicate-test ]]; then
-            sleep 120
-            post
-          fi
