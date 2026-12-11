@@ -28,7 +28,31 @@
       }
     ],
     "verdict_url": "https://github.com/chazillas/factory-first-install/blob/main/.factory/verdicts/1492781449-48811554853-1.json",
-    "ordinary_completion": "pending"
+    "ordinary_completion": {
+      "status": "receipt and native wake verified; supervisor verdict pending",
+      "preflights": [
+        {
+          "run": 48824810128,
+          "attempt": 1,
+          "reporter": 48824856001,
+          "comment": 7627131984,
+          "conclusion": "failure"
+        },
+        {
+          "run": 48824984241,
+          "attempt": 1,
+          "reporter": 48825130939,
+          "comment": 7627172678,
+          "conclusion": "success"
+        }
+      ],
+      "skipped_jobs": [
+        "claim",
+        "repair",
+        "verify",
+        "stage"
+      ]
+    }
   },
   "test": {
     "run_id": 48811554853,
