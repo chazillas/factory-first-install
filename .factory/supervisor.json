@@ -15,7 +15,21 @@
   "destination": {
     "conversation_id": "6b1c0b2b-c744-83e9-9e69-4a94f7c46cd2"
   },
-  "verification": "pending delayed duplicate probe; see .factory/deliveries and .factory/verdicts",
+  "verification": {
+    "delayed_duplicate_test": "PASS",
+    "deliveries": [
+      {
+        "webhook_delivery_id": "875bf7c2-f579-11f1-881c-c7f6042b2e5d",
+        "comment_id": 7625866761
+      },
+      {
+        "webhook_delivery_id": "cf4a5ccc-f579-11f1-8745-2aea0e9cae66",
+        "comment_id": 7625937630
+      }
+    ],
+    "verdict_url": "https://github.com/chazillas/factory-first-install/blob/main/.factory/verdicts/1492781449-48811554853-1.json",
+    "ordinary_completion": "pending"
+  },
   "test": {
     "run_id": 48811554853,
     "attempt": 1
