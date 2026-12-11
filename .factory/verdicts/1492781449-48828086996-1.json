@@ -1,0 +1,53 @@
+{
+  "repository_id": 1492781449,
+  "source_run": 48828086996,
+  "attempt": 1,
+  "comment_id": 7627689177,
+  "receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7627689177",
+  "webhook_delivery_id": "809fe78c-f582-11f1-8132-beb9cb40c42c",
+  "wake_source": "native GitHub issue_comment.created on tracking PR #1",
+  "reporter_run": 48828855185,
+  "observed_at": "2026-12-11T16:49:24.831Z",
+  "source_workflow": ".github/workflows/hosted-repair.yml",
+  "source_branch": "main",
+  "source_workflow_id": 449944931,
+  "source_commit": "449e330cb7bf29be0157208c6a87c8247cf3a32c",
+  "reporter_workflow": ".github/workflows/supervisor-receipt.yml",
+  "reporter_workflow_id": 449994551,
+  "jobs": [
+    {
+      "id": 150134717798,
+      "name": "baseline",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150135634676,
+      "name": "claim",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150135782848,
+      "name": "repair",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150136257192,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150137219532,
+      "name": "stage",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "verdict": "replacement_repair_verified_and_staged",
+  "review_url": "https://chazillas.github.io/factory-first-install/?renderer=2d#case?beat=19",
+  "worker_dispatches_by_supervisor": 0,
+  "deployments_by_supervisor": 0
+}
