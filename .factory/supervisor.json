@@ -1,0 +1,24 @@
+{
+  "repository": "chazillas/factory-first-install",
+  "repository_id": 1492781449,
+  "product_record": ".factory/product.json",
+  "source_workflow": ".github/workflows/hosted-repair.yml",
+  "source_branch": "main",
+  "reporter": ".github/workflows/supervisor-receipt.yml",
+  "subscription_id": "Automation_542ebed01bec81919cb72d8867ac4107",
+  "event": "github.pull_request",
+  "filters": {
+    "pull_request_number": 1,
+    "enable_comments": true,
+    "include_bot_reviews": true
+  },
+  "destination": {
+    "conversation_id": "6b1c0b2b-c744-83e9-9e69-4a94f7c46cd2"
+  },
+  "verification": "pending delayed duplicate probe; see .factory/deliveries and .factory/verdicts",
+  "test": {
+    "run_id": 48811554853,
+    "attempt": 1
+  },
+  "repair_authority": 0
+}
