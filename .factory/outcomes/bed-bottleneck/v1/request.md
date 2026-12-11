@@ -1,0 +1,1 @@
+Great job! Next, help a shift lead recognize a bed bottleneck earlier. Use the hospital simulator to propose the smallest experiment worth running. Bring me the outcome, scope, and evaluation for review before engineering starts.
