@@ -1,0 +1,118 @@
+{
+  "repository_id": 1492781449,
+  "source_run": 48811554853,
+  "attempt": 1,
+  "comment_id": 7625937630,
+  "receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7625937630",
+  "receipt_body": "FACTORY_RECEIPT_V1\nrepository_id=1492781449\nsource_run=48811554853\nattempt=1\nreporter_run=48814745744\nkind=delayed-duplicate-test",
+  "first_comment_id": 7625866761,
+  "receipt_times": [
+    "2026-12-11T15:42:53Z",
+    "2026-12-11T15:44:53Z"
+  ],
+  "identical_body": true,
+  "webhook_delivery_id": "cf4a5ccc-f579-11f1-8745-2aea0e9cae66",
+  "wake_source": "native GitHub issue_comment.created on tracking PR #1",
+  "delivery": "duplicate",
+  "verdict_path": ".factory/verdicts/1492781449-48811554853-1.json",
+  "verdict_blob_sha": "0a912beed713e8501bf49b242ce035f2d509c8a4",
+  "verdict_file_count": 1,
+  "reporter_run": 48814745744,
+  "reporter_job": 150087287024,
+  "observed_at": "2026-12-11T15:45:50.785Z",
+  "run_history": [
+    {
+      "id": 48814745744,
+      "path": ".github/workflows/supervisor-receipt.yml",
+      "branch": "main",
+      "attempt": 1,
+      "created": "2026-12-11T15:32:43Z",
+      "updated": "2026-12-11T15:44:57Z",
+      "conclusion": "success"
+    },
+    {
+      "id": 48811554853,
+      "path": ".github/workflows/hosted-repair.yml",
+      "branch": "main",
+      "attempt": 1,
+      "created": "2026-12-11T15:15:58Z",
+      "updated": "2026-12-11T15:17:37Z",
+      "conclusion": "failure"
+    },
+    {
+      "id": 48807211838,
+      "path": ".github/workflows/hosted-repair.yml",
+      "branch": "main",
+      "attempt": 1,
+      "created": "2026-12-11T14:53:06Z",
+      "updated": "2026-12-11T14:54:06Z",
+      "conclusion": "success"
+    },
+    {
+      "id": 48807112899,
+      "path": ".github/workflows/hosted-repair.yml",
+      "branch": "main",
+      "attempt": 1,
+      "created": "2026-12-11T14:52:34Z",
+      "updated": "2026-12-11T14:53:57Z",
+      "conclusion": "success"
+    },
+    {
+      "id": 48805989086,
+      "path": ".github/workflows/guided-simulator.yml",
+      "branch": "main",
+      "attempt": 1,
+      "created": "2026-12-11T14:46:25Z",
+      "updated": "2026-12-11T14:47:27Z",
+      "conclusion": "success"
+    },
+    {
+      "id": 48805178681,
+      "path": ".github/workflows/factory-install.yml",
+      "branch": "main",
+      "attempt": 1,
+      "created": "2026-12-11T14:42:02Z",
+      "updated": "2026-12-11T14:42:10Z",
+      "conclusion": "success"
+    }
+  ],
+  "source_jobs": [
+    {
+      "id": 150075967903,
+      "name": "baseline",
+      "attempt": 1,
+      "conclusion": "success"
+    },
+    {
+      "id": 150076766086,
+      "name": "claim",
+      "attempt": 1,
+      "conclusion": "success"
+    },
+    {
+      "id": 150076829918,
+      "name": "repair",
+      "attempt": 1,
+      "conclusion": "failure"
+    },
+    {
+      "id": 150077048597,
+      "name": "verify",
+      "attempt": 1,
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150077049300,
+      "name": "stage",
+      "attempt": 1,
+      "conclusion": "skipped"
+    }
+  ],
+  "checks": {
+    "new_repair_runs": 0,
+    "new_worker_starts": 0,
+    "new_factory_deployments": 0,
+    "basis": "All six repository Actions runs enumerated. All three hosted-repair runs finished at attempt 1 before reporter start. Only reporter active in test interval, with one report job. Source stage skipped.",
+    "result": "PASS"
+  }
+}
