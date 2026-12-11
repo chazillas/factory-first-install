@@ -1,5 +1,37 @@
 {
   "schema": 1,
   "repository": "chazillas/factory-first-install",
-  "purpose": "Test whether a newcomer can set up the factory using only START-HERE.md."
+  "purpose": "Test whether a newcomer can set up the factory using only START-HERE.md.",
+  "current_outcome": {
+    "name": "Recognize a recovery-bed bottleneck earlier",
+    "version": "v1",
+    "original_request": "https://github.com/chazillas/factory-first-install/blob/6218e339b38e04edc2684df54cc1f998e88d088c/.factory/outcomes/bed-bottleneck/v1/request.md",
+    "proposal": "https://github.com/chazillas/factory-first-install/blob/6218e339b38e04edc2684df54cc1f998e88d088c/.factory/outcomes/bed-bottleneck/v1/proposal.md",
+    "simulator_evidence": {
+      "revision": "bcb2f8938722ad41ab681f1c43360ab1830693c1",
+      "source": "https://github.com/chazillas/srs-ai-navigator/blob/bcb2f8938722ad41ab681f1c43360ab1830693c1/src/lib/hospital-sim.ts",
+      "scenario": "Seeded all-six-intervention replay. Recovery queue sampled every 30 simulated minutes.",
+      "growing": [
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      "short_lived": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    "reviewer": {
+      "name": "Paul, the Master of Timeless Design",
+      "status": "pending",
+      "handoff": "Select @Paul in this product conversation to request an attributable review of the linked v1 and simulator evidence."
+    },
+    "pending_decision": "I want to review the commission before engineering starts.",
+    "engineering_authorized": false
+  }
 }
