@@ -23,7 +23,24 @@ jobs:
           npm install -g @openai/codex@0.177.1
           codex --version
           codex exec --help
-          codex sandbox linux --help
+      - &sandbox-probe
+        name: Qualify the unattended workspace sandbox
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y bubblewrap apparmor-profiles
+          sudo apparmor_parser -r /usr/share/apparmor/extra-profiles/bwrap-userns-restrict
+          codex --version
+          codex sandbox --help
+          fixture=src/components/HospitalTwin.tsx
+          marker=".factory-sandbox-probe-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          test ! -e "$marker"
+          trap 'rm -f -- "$marker"' EXIT
+          expected=$(sha256sum "$fixture")
+          timeout 45s codex -c 'sandbox_mode="workspace-write"' -c 'approval_policy="on-request"' sandbox -- bash -ec 'sha256sum "$1" > "$2"' probe "$fixture" "$marker" </dev/null
+          test "$(cat "$marker")" = "$expected"
+          printf 'PASS: %s read in workspace-write sandbox; marker independently matched %s. Approval on-request, no stdin.\n' "$(codex --version)" "$expected" >> "$GITHUB_STEP_SUMMARY"
       - run: npm ci && npm run build
       - run: python -m pip install playwright==1.51.0 && python -m playwright install --with-deps chromium
       - name: Exercise presenter link in browser
@@ -79,6 +96,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install -g @openai/codex@0.177.1
+      - *sandbox-probe
       - name: Generate one candidate
         env:
           CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}
