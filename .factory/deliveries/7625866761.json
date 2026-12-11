@@ -1,0 +1,17 @@
+{
+  "repository_id": 1492781449,
+  "source_run": 48811554853,
+  "attempt": 1,
+  "comment_id": 7625866761,
+  "receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7625866761",
+  "webhook_delivery_id": "875bf7c2-f579-11f1-881c-c7f6042b2e5d",
+  "wake_source": "native GitHub issue_comment.created on tracking PR #1",
+  "reporter_run": 48814745744,
+  "observed_at": "2026-12-11T15:44:06.050Z",
+  "receipt_body": "FACTORY_RECEIPT_V1\nrepository_id=1492781449\nsource_run=48811554853\nattempt=1\nreporter_run=48814745744\nkind=delayed-duplicate-test",
+  "verdict_path": ".factory/verdicts/1492781449-48811554853-1.json",
+  "verdict_commit": "610d261544526b8c26857fb6497c455ea764cc6e",
+  "delivery": "first",
+  "worker_dispatches_by_supervisor": 0,
+  "deployments_by_supervisor": 0
+}
