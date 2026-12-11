@@ -30,11 +30,11 @@
       "role": "Product Designer",
       "name": "Paul, the Master of Timeless Design",
       "plugin_id": "Plugin_41d3650c8f008191a7de703d0ec923ec",
-      "status": "pending",
-      "setup_instructions": "https://github.com/chazillas/auto-prod-eng-factory/blob/46d14dc8044fa5141ee31b56c0a66fbf15434892/START-HERE.md#connect-the-product-designer",
+      "status": "review returned",
+      "setup_instructions": "https://github.com/chazillas/auto-prod-eng-factory/blob/0493cf06ac58e76b8ef65c258b4161bcfcb22fa7/START-HERE.md#connect-the-product-designer",
       "invocation": {
-        "supervisor_method": null,
-        "verification": "Owner-assisted composer selection is the only identified route. Automatic consultation is pending.",
+        "supervisor_method": "isolated reviewer using installed plugin instructions",
+        "verification": "Verified for this installation by one returned bed-bottleneck v1 review.",
         "routes_checked": [
           {
             "route": "Installed plugin and actions exposed in the supervisor conversation",
@@ -43,6 +43,10 @@
           {
             "route": "Existing product configuration and subscriptions",
             "result": "The active product supervisor receives GitHub Actions receipts on PR #1. No configured recipient accepts a supervisor request for Paul. The earlier trial handoff receives an already written brief."
+          },
+          {
+            "route": "Aspen consultation method",
+            "result": "Supervisor launched one fresh reviewer in isolation. The reviewer loaded the installed Paul instructions and returned its critique."
           }
         ],
         "qualification": {
@@ -53,16 +57,27 @@
             "current_outcome.simulator_evidence",
             "current_outcome.proposal"
           ],
-          "result": "Stopped before submission because the available route requires the owner to select Paul in the composer."
+          "result": "Review returned and preserved."
         },
         "owner_assisted_alternative": "Select Paul, the Master of Timeless Design in the composer to initiate the review."
       },
       "consultation": {
-        "status": "pending",
-        "dispatch_count": 0,
-        "initiated_by": null,
-        "request": null,
-        "response": null
+        "status": "returned",
+        "dispatch_count": 1,
+        "initiated_by": "Product Supervisor",
+        "execution_method": "isolated reviewer using installed plugin instructions",
+        "request": "https://github.com/chazillas/factory-first-install/blob/078335c0e886dd9e64e7b25606d7d1e861d05127/.factory/outcomes/bed-bottleneck/designer-review/assignment.md",
+        "response": "https://github.com/chazillas/factory-first-install/blob/951db95225852d592456de420cad43d6b47c8d8e/.factory/outcomes/bed-bottleneck/designer-review/response.md",
+        "loaded_package": {
+          "plugin_id": "Plugin_41d3650c8f008191a7de703d0ec923ec",
+          "package_name": "gpt-f6d801f230b37415a3e9e688cd8f1642",
+          "resource": "skill://Plugin_41d3650c8f008191a7de703d0ec923ec/instructions/SKILL.md",
+          "bundle_version": "0.2.1+bundle.c96fb75bdd76436675e0ae0abca4f2ba"
+        },
+        "input_revisions": {
+          "frozen_v1": "6218e339b38e04edc2684df54cc1f998e88d088c",
+          "simulator": "bcb2f8938722ad41ab681f1c43360ab1830693c1"
+        }
       },
       "identity_verification": {
         "status": "verified",
