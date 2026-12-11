@@ -1,0 +1,31 @@
+name: Factory installation check
+on:
+  push:
+    paths:
+      - '.factory/product.json'
+      - '.github/workflows/factory-install.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hosted:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify this product on the execution host
+        shell: python
+        run: |
+          import json, os, pathlib, subprocess
+          product = json.loads(pathlib.Path(".factory/product.json").read_text())
+          repo = os.environ["GITHUB_REPOSITORY"]
+          sha = os.environ["GITHUB_SHA"]
+          if product.get("schema") != 1 or product.get("repository") != repo or not product.get("purpose", "").strip():
+              raise SystemExit("Product record is missing or belongs to another repository")
+          if subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip() != sha:
+              raise SystemExit("Checkout revision mismatch")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as report:
+              print(f"Hosted setup PASS for {repo} at {sha}.", file=report)
+              print("Worker, reviewers, staging and event delivery: UNTESTED.", file=report)
