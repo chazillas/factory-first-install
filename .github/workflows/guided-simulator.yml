@@ -1,0 +1,61 @@
+name: Guided simulator qualification
+on:
+  push:
+    paths: ['.github/workflows/guided-simulator.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fixture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - revision: bcb2f8938722ad41ab681f1c43360ab1830693c1
+            expected: '18'
+          - revision: dd69931a7defe4ee64aa0c28139e81e6c4674cd5
+            expected: '19'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: chazillas/srs-ai-navigator
+          ref: ${{ matrix.revision }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm ci && npm run build
+      - run: python -m pip install playwright==1.51.0 && python -m playwright install --with-deps chromium
+      - name: Exercise presenter link in browser
+        env:
+          EXPECTED: ${{ matrix.expected }}
+        run: |
+          python -m http.server 4173 --directory dist >/tmp/simulator.log 2>&1 &
+          python - <<'PY'
+          import os, pathlib
+          from playwright.sync_api import sync_playwright, expect
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(permissions=["clipboard-read", "clipboard-write"])
+              page.goto("http://localhost:4173/?renderer=2d#case?beat=19")
+              button = page.get_by_test_id("story-copy-link")
+              button.click()
+              expect(button).to_have_text("Link copied")
+              link = page.evaluate("navigator.clipboard.readText()")
+              assert link.endswith("#case?beat=" + os.environ["EXPECTED"]), link
+              with pathlib.Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a") as summary:
+                  print("Presenter step 19 copied", link, file=summary)
+              browser.close()
+          PY
+  worker-binding:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Inspect hosted worker credential binding
+        env:
+          HAS_KEY: ${{ secrets.OPENAI_API_KEY != '' }}
+        run: |
+          echo "OPENAI_API_KEY configured on this runner: $HAS_KEY" >> "$GITHUB_STEP_SUMMARY"
+          echo "Codex invocation, gstack QA, dispatch recovery and staging delivery require separate qualification." >> "$GITHUB_STEP_SUMMARY"
+          echo "Worker binding configured=$HAS_KEY"
