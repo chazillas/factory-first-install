@@ -1,0 +1,52 @@
+{
+  "repository_id": 1492781449,
+  "source_run": 48824984241,
+  "attempt": 1,
+  "comment_id": 7627172678,
+  "receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7627172678",
+  "webhook_delivery_id": "c2a0fd9a-f57f-11f1-8aae-74f068a23b36",
+  "wake_source": "native GitHub issue_comment.created on tracking PR #1",
+  "reporter_run": 48825130939,
+  "observed_at": "2026-12-11T16:36:57.451Z",
+  "source_workflow_id": 449944931,
+  "source_workflow": ".github/workflows/hosted-repair.yml",
+  "source_branch": "main",
+  "reporter_workflow_id": 449994551,
+  "reporter_workflow": ".github/workflows/supervisor-receipt.yml",
+  "source_commit": "95407732f219e132756ac61af67c4f2c2aebfa39",
+  "jobs": [
+    {
+      "id": 150123644520,
+      "name": "baseline",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150124136170,
+      "name": "claim",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150124136716,
+      "name": "repair",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150124138074,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150124140233,
+      "name": "stage",
+      "status": "completed",
+      "conclusion": "skipped"
+    }
+  ],
+  "verdict": "no_worker_preflight_passed",
+  "worker_starts": 0,
+  "deployments": 0
+}
