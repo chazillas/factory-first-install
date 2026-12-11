@@ -18,7 +18,12 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22'
-      - run: npm install -g @openai/codex@0.177.1 && codex exec --help
+      - name: Inspect the pinned worker CLI without starting a worker
+        run: |
+          npm install -g @openai/codex@0.177.1
+          codex --version
+          codex exec --help
+          codex sandbox linux --help
       - run: npm ci && npm run build
       - run: python -m pip install playwright==1.51.0 && python -m playwright install --with-deps chromium
       - name: Exercise presenter link in browser
