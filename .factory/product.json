@@ -27,31 +27,26 @@
       ]
     },
     "reviewer": {
-      "name": "Paul, the Master of Timeless Design",
-      "status": "pending",
-      "handoff": "Select @Paul in this product conversation to request an attributable review of the linked v1 and simulator evidence.",
       "role": "Product Designer",
+      "name": "Product Design",
+      "plugin_id": "Plugin_fa77aec24fc08191bc6e57f377126d76",
+      "status": "pending",
       "setup_instructions": "https://github.com/chazillas/auto-prod-eng-factory/blob/46d14dc8044fa5141ee31b56c0a66fbf15434892/START-HERE.md#connect-the-product-designer",
       "invocation": {
         "supervisor_method": null,
-        "verification": "pending; no authenticated route to the selected designer was available",
-        "owner_assisted_method": "Select @Paul, the Master of Timeless Design in the product conversation composer.",
+        "verification": "Plugin is available in the workspace catalog; not installed. Supervisor invocation has not been qualified.",
         "routes_checked": [
           {
-            "route": "Workspace plugin and callable actions",
-            "result": "Paul's named instructions are present. No action exposed here accepts a brief and returns a Paul-attributed response."
+            "route": "Plugin management and available supervisor actions",
+            "result": "Confirmed exact Product Design listing and ID, installed=false; no matching callable action or loaded Product Design plugin."
           },
           {
-            "route": "GitHub and existing handoffs",
-            "result": "Product PR #1 receives Actions completion receipts. The earlier Paul trials in auto-prod-eng-factory accepted briefs returning to the supervisor; their subscriptions are paused. No configured recipient for a new outgoing design assignment was found."
-          },
-          {
-            "route": "Supervisor-accessible ChatGPT browser",
-            "result": "Signed out. No authenticated Paul composer session was available."
+            "route": "Existing handoffs",
+            "result": "Product supervisor subscription handles GitHub workflow receipts. No Product Design recipient configured in the installation."
           }
         ],
-        "proposed_change": "Authorize a one-time browser connection to the owner's existing ChatGPT workspace. Qualify a dedicated conversation with Paul selected, then save its destination if the supervisor can submit this frozen brief once and retrieve an attributable reply. Future use depends on session availability.",
-        "decision": "Await owner approval before establishing the route."
+        "next_step": "Install Product Design in this workspace. Re-check which review actions it exposes to the supervisor, then qualify a supported direct route with the existing bed-bottleneck review. If it is composer-only, report that limitation before proposing a new handoff.",
+        "owner_assisted_alternative": "After installation, select Product Design in the composer for an owner-initiated review."
       },
       "consultation": {
         "status": "pending",
