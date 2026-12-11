@@ -1,0 +1,13 @@
+{
+  "repository": "chazillas/factory-first-install",
+  "authorized_by": "chazillas (product owner in installation conversation)",
+  "authorized_on": "2026-12-11",
+  "purpose": "One replacement Codex repair for the presenter-link defect",
+  "original_run_id": 48811554853,
+  "original_claim": "refs/heads/factory-claims/presenter-link-v1",
+  "original_claim_sha": "fd1064fe93409195c77fa1cdf2095e8a7c3f0d35",
+  "replacement_claim": "refs/heads/factory-claims/presenter-link-replacement-1",
+  "max_new_workers": 1,
+  "fixture": "bcb2f8938722ad41ab681f1c43360ab1830693c1",
+  "acceptance": "Independently verify all 19 presenter links. Publish the verified candidate to sandbox Pages only if all pass. On any failure stop and report."
+}
