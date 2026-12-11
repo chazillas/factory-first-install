@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "runner": "ubuntu-24.04",
+  "codex_cli": "0.177.1",
+  "sandbox_mode": "workspace-write",
+  "approval_policy": "on-request",
+  "stdin": "closed",
+  "fixture_revision": "bcb2f8938722ad41ab681f1c43360ab1830693c1",
+  "fixture": "src/components/HospitalTwin.tsx",
+  "test": "Codex sandbox computed the fixture SHA-256 and wrote it to a disposable workspace marker. The outer shell independently computed the expected value, compared the marker, and removed it.",
+  "run": "https://github.com/chazillas/factory-first-install/actions/runs/48824984241",
+  "job": "https://github.com/chazillas/factory-first-install/actions/runs/48824984241/job/150123644520",
+  "workflow_revision": "95407732f219e132756ac61af67c4f2c2aebfa39",
+  "initial_failure_run": "https://github.com/chazillas/factory-first-install/actions/runs/48824810128",
+  "initial_error": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted",
+  "runner_setup": "Ubuntu bubblewrap and apparmor-profiles packages, bwrap-userns-restrict profile loaded for the runner",
+  "worker_starts": 0,
+  "deployments": 0
+}
