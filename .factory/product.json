@@ -29,7 +29,37 @@
     "reviewer": {
       "name": "Paul, the Master of Timeless Design",
       "status": "pending",
-      "handoff": "Select @Paul in this product conversation to request an attributable review of the linked v1 and simulator evidence."
+      "handoff": "Select @Paul in this product conversation to request an attributable review of the linked v1 and simulator evidence.",
+      "role": "Product Designer",
+      "setup_instructions": "https://github.com/chazillas/auto-prod-eng-factory/blob/46d14dc8044fa5141ee31b56c0a66fbf15434892/START-HERE.md#connect-the-product-designer",
+      "invocation": {
+        "supervisor_method": null,
+        "verification": "pending; no authenticated route to the selected designer was available",
+        "owner_assisted_method": "Select @Paul, the Master of Timeless Design in the product conversation composer.",
+        "routes_checked": [
+          {
+            "route": "Workspace plugin and callable actions",
+            "result": "Paul's named instructions are present. No action exposed here accepts a brief and returns a Paul-attributed response."
+          },
+          {
+            "route": "GitHub and existing handoffs",
+            "result": "Product PR #1 receives Actions completion receipts. The earlier Paul trials in auto-prod-eng-factory accepted briefs returning to the supervisor; their subscriptions are paused. No configured recipient for a new outgoing design assignment was found."
+          },
+          {
+            "route": "Supervisor-accessible ChatGPT browser",
+            "result": "Signed out. No authenticated Paul composer session was available."
+          }
+        ],
+        "proposed_change": "Authorize a one-time browser connection to the owner's existing ChatGPT workspace. Qualify a dedicated conversation with Paul selected, then save its destination if the supervisor can submit this frozen brief once and retrieve an attributable reply. Future use depends on session availability.",
+        "decision": "Await owner approval before establishing the route."
+      },
+      "consultation": {
+        "status": "pending",
+        "dispatch_count": 0,
+        "initiated_by": null,
+        "request": null,
+        "response": null
+      }
     },
     "pending_decision": "I want to review the commission before engineering starts.",
     "engineering_authorized": false
