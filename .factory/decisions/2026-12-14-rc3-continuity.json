@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "repository": "chazillas/factory-first-install",
+  "release": "v0.1.0-rc.3",
+  "source_sha": "1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58",
+  "check": "fresh-chat continuity",
+  "status": "pass",
+  "basis": "owner-confirmed",
+  "owner": "Charles",
+  "owner_statement": "I accept the RC3 fresh-chat continuity qualification as a PASS. The independent conversation successfully recovered our product evolution, discovery evidence, pending decision and delegated authority.",
+  "scope": "Owner confirmation of a separate read-only conversation. No new operator walkthrough or hosted recovery test.",
+  "product": "https://github.com/chazillas/factory-first-install/blob/6a3d3940d3829ee54fc09d2faf1212321f4907af/.factory/product.json",
+  "discovery": "https://github.com/chazillas/factory-first-install/blob/fc9d7ca62420d61a5d8f21fac3f81232d75ce630/.factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md",
+  "pending_decision": "Charles to review the proposed two-case workflow walkthrough. Simulator prototyping and engineering require separate approval.",
+  "authority_unchanged": {
+    "paid_engineering": false,
+    "new_deployments": false,
+    "product_implementation": false,
+    "phase_4": false,
+    "repair_allowance": 0
+  }
+}

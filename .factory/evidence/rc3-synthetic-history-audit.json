@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "evidence_type": "Synthetic participant rehearsals only",
+  "audited_main": "6a3d3940d3829ee54fc09d2faf1212321f4907af",
+  "product_record": "https://github.com/chazillas/factory-first-install/blob/6a3d3940d3829ee54fc09d2faf1212321f4907af/.factory/product.json",
+  "outcome": "Recognize a recovery-bed bottleneck earlier",
+  "frozen_rules": "https://github.com/chazillas/factory-first-install/blob/ca8f22fed8ce97108983e516455d748447a14742/.factory/outcomes/bed-bottleneck/designer-review/proposed-commission.md",
+  "prior_record": "The original request, frozen proposal, designer review, revised commission, approval and assignments were present. Neither synthetic participant report nor its results or source links were in the product history. The Phase 1–3 simulator studies address a different question.",
+  "verification": "Both saved reports were read in full. Checked 60 unique scheduled responses per report, replay order and counts against the assignments. Recomputed X timing and Y escalation from the recorded codes. This did not independently recode the wording.",
+  "legend": {
+    "A": "Current count",
+    "B": "History",
+    "X": "Growing queue",
+    "Y": "Short-lived queue",
+    "timing": "The second qualifying lead on B must check at least 30 simulated minutes earlier than on A.",
+    "guardrail": "No more distinct leads on B than A may request extra staffing or capacity on Y."
+  },
+  "reports": [
+    {
+      "filename": "Hospital-Lab-Synthetic-Rehearsal.md",
+      "version": "0",
+      "observations": 60,
+      "groups": {
+        "A": {
+          "qualifiers_X": 3,
+          "median_minutes_X": 60,
+          "escalators_Y": 0
+        },
+        "B": {
+          "qualifiers_X": 3,
+          "median_minutes_X": 60,
+          "escalators_Y": 0
+        }
+      },
+      "synthetic_result": "Timing criterion failed. The two displays tied.",
+      "method": "One author scripted and scored six fictional leads with the rubric and both replays visible.",
+      "limitation": "The reported sensitivity check shows one assumed memory change could reverse the timing result."
+    },
+    {
+      "filename": "Hospital-Lab-Blinded-Agents.md",
+      "version": "0",
+      "observations": 60,
+      "groups": {
+        "A": {
+          "qualifiers_X": 2,
+          "median_minutes_X": 0,
+          "escalators_Y": 0
+        },
+        "B": {
+          "qualifiers_X": 3,
+          "median_minutes_X": 0,
+          "escalators_Y": 0
+        }
+      },
+      "synthetic_result": "Timing criterion failed. The two displays tied.",
+      "method": "Six separate conversations with the same underlying model. Agents saw one card at a time without the scoring rubric or future cards. The facilitator scored the collected responses.",
+      "limitation": "Both groups reached the threshold before history appeared. The final X card for S06 was corrected after a mistaken zero. Excluding that response leaves the primary results unchanged."
+    }
+  ],
+  "gaps": [
+    "Full response tables and scorecards remain in the owner's saved files. This administrative audit includes filenames and aggregate results only.",
+    "No separate, independently scored set of raw answers or complete source transcripts was identified in the product repository.",
+    "Neither rehearsal supplies human participant returns or evidence of real-world effectiveness."
+  ],
+  "human_trial": "Separate and open. No synthetic answers count toward P01 through P06.",
+  "authority_change": false
+}
