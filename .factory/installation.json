@@ -49,12 +49,14 @@
     "duplicate_delivery": {
       "status": "blocked",
       "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/2533fda809dcf8546e9561c42fd1ddc6677cd7f5/.factory/supervisor.json",
+        "https://github.com/chazillas/factory-first-install/blob/e396ed007ceb9991efc6c80a4a36de33952eb5e8/.factory/evidence/rc3-reporter-49382085270.json",
         "https://github.com/chazillas/factory-first-install/actions/runs/49382085270",
         "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712523360",
         "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712580209",
         "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json"
       ],
-      "detail": "Two identical bot comments and two supervisor starts observed. Awaiting durable native delivery IDs before confirming handoff."
+      "detail": "Reporter passed. Both supervisor runs started. Awaiting authenticated delivery records before confirming end-to-end deduplication. Preserve the ordinary verdict. Browser closure and notification receipt unobserved."
     },
     "recovery_drill": {
       "status": "pass",
