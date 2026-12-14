@@ -1,0 +1,87 @@
+{
+  "repository_id": 1492781449,
+  "source_run": 48824984241,
+  "attempt": 1,
+  "comment_id": 7712580209,
+  "receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712580209",
+  "webhook_delivery_id": "62a5f110-f7fb-11f1-96ce-6c8a3ffcd6fe",
+  "wake_source": "native GitHub issue_comment.created on tracking PR #1",
+  "reporter_run": 49382085270,
+  "reporter_workflow": ".github/workflows/supervisor-receipt.yml",
+  "reporter_commit": "b4fc2310676c4b4b5248afe074aa42df133aaf8a",
+  "observed_at": "2026-12-14T20:31:48.949Z",
+  "delivery": "duplicate",
+  "kind": "duplicate_test",
+  "receipt_body": "FACTORY_RECEIPT_V1\nrepository_id=1492781449\nsource_run=48824984241\nattempt=1\nreporter_run=49382085270\nkind=duplicate_test",
+  "first_delivery_path": ".factory/deliveries/7712523360.json",
+  "first_receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712523360",
+  "first_webhook_delivery_id": "1abc5bdc-f7fb-11f1-9c5b-4fed56aafd48",
+  "verdict_path": ".factory/verdicts/1492781449-48824984241-1.json",
+  "verdict_blob": "348449eb3ed04ec0d5081f90e481c6cab18ec802",
+  "verdict_commit": "aa5de5806a95e638886e0bb1e46d92a41d74bde5",
+  "source_jobs": [
+    {
+      "id": 150123644520,
+      "name": "baseline",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150124136170,
+      "name": "claim",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150124136716,
+      "name": "repair",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150124138074,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150124140233,
+      "name": "stage",
+      "status": "completed",
+      "conclusion": "skipped"
+    }
+  ],
+  "duplicate_evidence": {
+    "comment_ids": [
+      7712523360,
+      7712580209
+    ],
+    "receipt_urls": [
+      "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712523360",
+      "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712580209"
+    ],
+    "webhook_delivery_ids": [
+      "1abc5bdc-f7fb-11f1-9c5b-4fed56aafd48",
+      "62a5f110-f7fb-11f1-96ce-6c8a3ffcd6fe"
+    ],
+    "distinct_comments": true,
+    "distinct_webhook_deliveries": true,
+    "exact_body_match": true,
+    "verdict_count": 1,
+    "verdict_blob": "348449eb3ed04ec0d5081f90e481c6cab18ec802",
+    "history_baseline_runs": 22,
+    "history_new_runs": [
+      49382085270,
+      49382482678
+    ],
+    "additional_repair_runs": 0,
+    "additional_repair_attempts": 0,
+    "additional_worker_starts": 0,
+    "additional_deployments": 0
+  },
+  "worker_dispatches_by_supervisor": 0,
+  "deployments_by_supervisor": 0,
+  "verdict": "duplicate_delivery_deduplicated_no_worker_no_deployment",
+  "chat_closed": "unobserved",
+  "notification_receipt": "unobserved"
+}
