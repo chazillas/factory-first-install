@@ -5,7 +5,7 @@
   "current_outcome": {
     "name": "Proactive recovery-bed bottleneck prevention",
     "version": "v1",
-    "status": "Discovery active",
+    "status": "Discovery active. Forecast comparison complete. Operational action to validate.",
     "owner_decision": "Charles selected proactive prevention as the next discovery priority. Retain the history card as a comparison baseline.",
     "commission": "https://github.com/chazillas/factory-first-install/blob/e975a26610eb001aa84a7ad334dce16a6152d6be/.factory/outcomes/proactive-bottleneck-prevention/v1/commission.md",
     "baseline": "https://github.com/chazillas/factory-first-install/blob/ca8f22fed8ce97108983e516455d748447a14742/.factory/outcomes/bed-bottleneck/designer-review/proposed-commission.md",
@@ -53,12 +53,14 @@
     "simulator_evidence": {
       "revision": "bcb2f8938722ad41ab681f1c43360ab1830693c1",
       "source": "https://github.com/chazillas/srs-ai-navigator/blob/bcb2f8938722ad41ab681f1c43360ab1830693c1/src/lib/hospital-sim.ts",
-      "first_replay": "https://github.com/chazillas/factory-first-install/blob/8c46d22fdf28ee390371d04c56bf05fccf048fbb/.factory/outcomes/proactive-bottleneck-prevention/v1/first-replay.md"
+      "first_replay": "https://github.com/chazillas/factory-first-install/blob/8c46d22fdf28ee390371d04c56bf05fccf048fbb/.factory/outcomes/proactive-bottleneck-prevention/v1/first-replay.md",
+      "forecast_evaluation": "https://github.com/chazillas/factory-first-install/blob/8c11f37b54407b14d0f1fc50e519f691fc46bc49/.factory/outcomes/proactive-bottleneck-prevention/v1/forecast-evaluation.md"
     },
-    "next_question": "Can we identify unresolved waits as well as queue growth, with enough time for a shift lead to act?",
+    "next_question": "Can the shift lead and bed coordinator confirm usable staffed places and change an assignment before the first expected wait, without increasing urgent or downstream delays?",
     "pending_decision": "Charles will review the evidence and proposed action before any simulator prototype or engineering.",
     "engineering_authorized": false,
-    "simulator_prototype_authorized": false
+    "simulator_prototype_authorized": false,
+    "discovery_finding": "Early forecast gains depended on advance reservations. The median lead before the first wait was 18 minutes among correct early warnings. Confirm the local workflow and response time before selecting a forecasting method."
   },
   "previous_outcomes": [
     {
