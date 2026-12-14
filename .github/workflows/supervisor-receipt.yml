@@ -1,5 +1,16 @@
 name: Product supervisor receipt
 on:
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: Completed no-worker push preflight run ID
+        required: true
+        type: string
+      attempt:
+        description: Preflight attempt
+        required: true
+        type: string
+        default: '1'
   workflow_run:
     workflows: ['Hosted Codex repair']
     branches: [main]
@@ -7,7 +18,7 @@ on:
 permissions: {}
 jobs:
   report:
-    if: github.repository_id == '1492781449'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     permissions:
@@ -15,16 +26,30 @@ jobs:
       pull-requests: write
     env:
       GH_TOKEN: ${{ github.token }}
-      SOURCE: ${{ github.event.workflow_run.id }}
-      ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+      TRACKING_PR: ${{ vars.FACTORY_TRACKING_PR }}
+      SOURCE: ${{ inputs.source_run || github.event.workflow_run.id }}
+      ATTEMPT: ${{ inputs.attempt || github.event.workflow_run.run_attempt }}
     steps:
       - name: Verify source and deliver receipt
         shell: bash
         run: |
           set -euo pipefail
+          [[ "$TRACKING_PR" =~ ^[1-9][0-9]*$ ]]
+          [[ "$SOURCE" =~ ^[1-9][0-9]*$ && "$ATTEMPT" =~ ^[1-9][0-9]*$ ]]
           api="repos/$GITHUB_REPOSITORY"
-          gh api "$api/actions/runs/$SOURCE/attempts/$ATTEMPT" | jq -e --argjson id "$SOURCE" --argjson a "$ATTEMPT" '.id==$id and .run_attempt==$a and .repository.id==1492781449 and .path==".github/workflows/hosted-repair.yml" and .head_branch=="main" and .status=="completed"' >/dev/null
+          gh api "$api/actions/runs/$SOURCE/attempts/$ATTEMPT" | jq -e --argjson repo "$GITHUB_REPOSITORY_ID" --argjson id "$SOURCE" --argjson a "$ATTEMPT" '.id==$id and .run_attempt==$a and .repository.id==$repo and .path==".github/workflows/hosted-repair.yml" and .head_branch=="main" and .status=="completed"' >/dev/null
           kind=completion
-          body=$(printf 'FACTORY_RECEIPT_V1\nrepository_id=1492781449\nsource_run=%s\nattempt=%s\nreporter_run=%s\nkind=%s' "$SOURCE" "$ATTEMPT" "$GITHUB_RUN_ID" "$kind")
-          post() { gh api --method POST "$api/issues/1/comments" -f body="$body" --jq .html_url >> "$GITHUB_STEP_SUMMARY"; }
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            gh api "$api/actions/runs/$SOURCE/attempts/$ATTEMPT" --jq .event | grep -qx push
+            gh api "$api/actions/runs/$SOURCE/attempts/$ATTEMPT/jobs" |
+              jq -e '([.jobs[] | select(.conclusion=="skipped") | .name] | sort) == ["claim","repair","stage","verify"] and (.jobs | length)==5 and any(.jobs[]; .name=="baseline" and .conclusion=="success")' >/dev/null
+            kind=duplicate_test
+            sleep 120
+          fi
+          body=$(printf 'FACTORY_RECEIPT_V1\nrepository_id=%s\nsource_run=%s\nattempt=%s\nreporter_run=%s\nkind=%s' "$GITHUB_REPOSITORY_ID" "$SOURCE" "$ATTEMPT" "$GITHUB_RUN_ID" "$kind")
+          post() { gh api --method POST "$api/issues/$TRACKING_PR/comments" -f body="$body" --jq .html_url >> "$GITHUB_STEP_SUMMARY"; }
           post
+          if [[ "$kind" == duplicate_test ]]; then
+            sleep 120
+            post
+          fi
