@@ -89,7 +89,7 @@
     "continuity": {
       "status": "untested",
       "evidence": [],
-      "detail": "Confirm independently at the next milestone."
+      "detail": "Owner deferred RC5 fresh-chat qualification until the next appropriate product milestone. The RC3 pass remains in the archived installation."
     }
   },
   "repository": "chazillas/factory-first-install",
@@ -159,13 +159,40 @@
     "fresh_plugin_import": "untested",
     "independent_second_operator": "untested",
     "rc5_automatic_delivery": {
-      "status": "untested",
-      "evidence": []
+      "status": "pass",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/actions/runs/49394204802",
+        "https://github.com/chazillas/factory-first-install/actions/runs/49394204802/job/152026264174",
+        "https://github.com/chazillas/factory-first-install/commit/521987b5d659e1e0bea0a0ff94160b123a4eb686",
+        "https://github.com/chazillas/factory-first-install/blob/521987b5d659e1e0bea0a0ff94160b123a4eb686/.factory/supervisor.json"
+      ],
+      "detail": "The push to main ran the packaged workflow. Both stored summaries matched a read-only replay of the existing ordinary and duplicate delivery evidence. Only two installation descriptions changed. No new receipt was generated.",
+      "delayed_evidence": {
+        "environment": "disposable snapshot only",
+        "withheld": "7712580209.json",
+        "duplicate_delivery": [
+          "pass",
+          "blocked",
+          "pass"
+        ],
+        "ordinary_delivery": "pass throughout"
+      }
     }
   },
   "qualification": {
     "status": "pending",
-    "previous": ".factory/upgrades/v0.1.0-rc.3-to-v0.1.0-rc.5.json"
+    "previous": ".factory/upgrades/v0.1.0-rc.3-to-v0.1.0-rc.5.json",
+    "pending_check": "continuity",
+    "pre_upgrade_main": "bc83c1c6a8c3ae809fe972573942226e0eb34af5",
+    "upgrade_commit": "0f851fbd90b3e404d2f46a9d1001fc9f666b2193",
+    "verified_on": "2026-12-14",
+    "tests": "All six packaged tests passed. Repeating the migration plan proposed no changes.",
+    "staging_marker": "b4250a3009085db47da3d7e42ca106fde941f623",
+    "history_review": {
+      "product": "https://github.com/chazillas/factory-first-install/blob/bc83c1c6a8c3ae809fe972573942226e0eb34af5/.factory/product.json",
+      "synthetic_audit": "https://github.com/chazillas/factory-first-install/blob/bc83c1c6a8c3ae809fe972573942226e0eb34af5/.factory/evidence/rc3-synthetic-history-audit.json",
+      "detail": "The three simulator studies and the earlier commission remain intact. The two synthetic rehearsals have an aggregate audit outside the product index. Raw answers remain separate from the open human trial. No product decisions changed."
+    }
   },
   "upgrade_history": [
     ".factory/upgrades/v0.1.0-rc.3-to-v0.1.0-rc.5.json"
