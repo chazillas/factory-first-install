@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-14",
+  "owner": "Charles",
+  "decision": "Adopt v0.1.0-rc.3 before beginning Phase 4. Authorize installation amendments and no-worker qualification only.",
+  "rationale": "Bring the existing installation up to the released operating and recovery instructions while retaining the product history and prior execution evidence.",
+  "current_outcome": "proactive-bottleneck-prevention",
+  "prior_product": "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/product.json",
+  "phase_3": "https://github.com/chazillas/factory-first-install/blob/fc9d7ca62420d61a5d8f21fac3f81232d75ce630/.factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md",
+  "pending_decision": "Charles to review the proposed two-case workflow walkthrough. Simulator prototyping and engineering require separate approval.",
+  "engineering_authorized": false,
+  "simulator_prototype_authorized": false,
+  "deployment_authorized": false,
+  "repair_allowance": 0
+}

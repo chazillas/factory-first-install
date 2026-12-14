@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "recorded_on": "2026-12-14",
+  "release": "v0.1.0-rc.3",
+  "source_sha": "1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58",
+  "repository_id": 1492781449,
+  "original_main": "e392ffc57cc3626426a8e2ce16823bf3e504f7b8",
+  "reporter_revision": "b4fc2310676c4b4b5248afe074aa42df133aaf8a",
+  "tracking_pr": 1,
+  "recovery": {
+    "scope": "Local simulation only, isolated temporary Git repository, Python 3 and Git. No hosted crash or real worker.",
+    "script": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/scripts/recovery-drill.py",
+    "blob": "67467d3e08c4ca9dae93a31ecac92794a5743f1d",
+    "exit_code": 0,
+    "stdout": "after-claim simulated starts 0 additional starts 0\nafter-start simulated starts 1 additional starts 0\n"
+  },
+  "reconciliation": {
+    "script": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/scripts/reconcile.py",
+    "blob": "d7333f00f77fbf89d6d546b384f63e9a3b4d3126",
+    "supervisor_blob": "e5e726d1e5494e559cf2a09a09c5463403f2e3d1",
+    "exit_code": 0,
+    "unchanged": true,
+    "ordinary": {
+      "status": "PASS",
+      "preflights": [
+        {
+          "run": 48824810128,
+          "attempt": 1,
+          "reporter": 48824856001,
+          "comment": 7627131984,
+          "conclusion": "failure",
+          "verdict_path": ".factory/verdicts/1492781449-48824810128-1.json"
+        },
+        {
+          "run": 48824984241,
+          "attempt": 1,
+          "reporter": 48825130939,
+          "comment": 7627172678,
+          "conclusion": "success",
+          "verdict_path": ".factory/verdicts/1492781449-48824984241-1.json"
+        }
+      ],
+      "skipped_jobs": [
+        "claim",
+        "repair",
+        "verify",
+        "stage"
+      ]
+    }
+  },
+  "qualification": {
+    "guided": "https://github.com/chazillas/factory-first-install/actions/runs/48805989086",
+    "sandbox": "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/qualification/workspace-sandbox-48824984241.json",
+    "independent": "https://github.com/chazillas/factory-first-install/actions/runs/48828086996/job/150136257192",
+    "published_marker_check": "https://github.com/chazillas/factory-first-install/actions/runs/48828086996/job/150137219532",
+    "claims": [
+      [
+        "refs/heads/factory-claims/presenter-link-replacement-1",
+        "449e330cb7bf29be0157208c6a87c8247cf3a32c"
+      ],
+      [
+        "refs/heads/factory-claims/presenter-link-v1",
+        "fd1064fe93409195c77fa1cdf2095e8a7c3f0d35"
+      ]
+    ],
+    "existing_verdict": "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json",
+    "test": "https://github.com/chazillas/factory-first-install/actions/runs/49382085270"
+  }
+}

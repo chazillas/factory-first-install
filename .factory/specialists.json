@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "roles": {
+    "Product Designer": {
+      "selection": "Paul, the Master of Timeless Design",
+      "package": "gpt-f6d801f230b37415a3e9e688cd8f1642",
+      "version": "0.2.1+bundle.c96fb75bdd76436675e0ae0abca4f2ba",
+      "method": "isolated reviewer using installed plugin instructions",
+      "review": "https://github.com/chazillas/factory-first-install/blob/951db95225852d592456de420cad43d6b47c8d8e/.factory/outcomes/bed-bottleneck/designer-review/response.md",
+      "plugin_id": "Plugin_41d3650c8f008191a7de703d0ec923ec",
+      "resource": "skill://Plugin_41d3650c8f008191a7de703d0ec923ec/instructions/SKILL.md",
+      "initiated_by": "Product Supervisor",
+      "request": "https://github.com/chazillas/factory-first-install/blob/078335c0e886dd9e64e7b25606d7d1e861d05127/.factory/outcomes/bed-bottleneck/designer-review/assignment.md",
+      "input_revisions": {
+        "frozen_v1": "6218e339b38e04edc2684df54cc1f998e88d088c",
+        "simulator": "bcb2f8938722ad41ab681f1c43360ab1830693c1"
+      },
+      "status": "pass",
+      "scope": "Existing installed package and returned bed-bottleneck v1 review. No new consultation or import.",
+      "setup": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/START-HERE.md#connect-the-product-designer"
+    }
+  }
+}
