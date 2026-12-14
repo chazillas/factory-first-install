@@ -96,7 +96,38 @@
       "deployments": 0,
       "evidence": "https://github.com/chazillas/factory-first-install/blob/e396ed007ceb9991efc6c80a4a36de33952eb5e8/.factory/evidence/rc3-reporter-49382085270.json",
       "chat_closed": "unobserved",
-      "notification_receipt": "unobserved"
+      "notification_receipt": "unobserved",
+      "reconciliation": {
+        "date": "2026-12-14",
+        "source": "https://github.com/chazillas/factory-first-install/blob/6a3d3940d3829ee54fc09d2faf1212321f4907af/.factory/supervisor.json",
+        "qualification_record": ".factory/evidence/rc3-qualification.json",
+        "verified_against": "Both completed native callbacks, original PR comments, the unchanged preflight verdict and GitHub run and attempt history.",
+        "baseline_run_count": 22,
+        "observed_run_count": 24,
+        "additional_run_ids": [
+          49382085270,
+          49382482678
+        ],
+        "source_jobs": {
+          "baseline": "success",
+          "claim": "skipped",
+          "repair": "skipped",
+          "verify": "skipped",
+          "stage": "skipped"
+        }
+      }
+    },
+    "continuity": {
+      "status": "PASS",
+      "basis": "owner-confirmed",
+      "confirmed_by": "Charles",
+      "confirmed_on": "2026-12-14",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/decisions/2026-12-14-rc3-continuity.json",
+        "https://github.com/chazillas/factory-first-install/blob/c68e94c9d5ebfa17f00f6b3c53fb384ab1f29ff7/.factory/product.json",
+        "https://github.com/chazillas/factory-first-install/blob/fc9d7ca62420d61a5d8f21fac3f81232d75ce630/.factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md"
+      ],
+      "detail": "Charles confirmed that an independent read-only conversation recovered product evolution, discovery evidence, the pending decision and delegated authority."
     }
   },
   "test": {

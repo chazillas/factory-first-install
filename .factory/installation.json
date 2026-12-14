@@ -87,11 +87,16 @@
       "detail": "Live marker b4250a3009085db47da3d7e42ca106fde941f623 matched the stage log. Step 19 of 19 reopened on December 14. No redeployment."
     },
     "continuity": {
-      "status": "untested",
+      "status": "pass",
+      "basis": "owner-confirmed",
+      "confirmed_by": "Charles",
+      "confirmed_on": "2026-12-14",
       "evidence": [
-        "https://github.com/chazillas/factory-first-install/blob/c68e94c9d5ebfa17f00f6b3c53fb384ab1f29ff7/.factory/product.json"
+        "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/decisions/2026-12-14-rc3-continuity.json",
+        "https://github.com/chazillas/factory-first-install/blob/c68e94c9d5ebfa17f00f6b3c53fb384ab1f29ff7/.factory/product.json",
+        "https://github.com/chazillas/factory-first-install/blob/fc9d7ca62420d61a5d8f21fac3f81232d75ce630/.factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md"
       ],
-      "detail": "This session preserved Phase 3. A fresh read-only chat must independently recover the decision, rationale and authority for RC3."
+      "detail": "Charles confirmed that an independent read-only conversation recovered product evolution, discovery evidence, the pending decision and delegated authority."
     }
   },
   "repository": "chazillas/factory-first-install",
@@ -160,5 +165,14 @@
     "hosted_crash_recovery": "untested",
     "fresh_plugin_import": "untested",
     "independent_second_operator": "untested"
+  },
+  "qualification": {
+    "status": "pass",
+    "date": "2026-12-14",
+    "scope": "Nine installation checks for this existing sandbox",
+    "report": ".factory/qualification/rc3-final.md",
+    "evidence": ".factory/evidence/rc3-qualification.json",
+    "owner_confirmation": "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/decisions/2026-12-14-rc3-continuity.json",
+    "synthetic_history_audit": "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/evidence/rc3-synthetic-history-audit.json"
   }
 }

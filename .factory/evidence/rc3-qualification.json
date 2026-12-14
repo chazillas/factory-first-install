@@ -65,5 +65,110 @@
     ],
     "existing_verdict": "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json",
     "test": "https://github.com/chazillas/factory-first-install/actions/runs/49382085270"
+  },
+  "final_qualification": {
+    "date": "2026-12-14",
+    "status": "pass",
+    "scope": "Nine installation checks for this existing sandbox",
+    "checks": {
+      "hosted": "pass",
+      "designer": "pass",
+      "sandbox": "pass",
+      "ordinary_delivery": "pass",
+      "duplicate_delivery": "pass",
+      "recovery_drill": "pass",
+      "independent_verification": "pass",
+      "staging": "pass",
+      "continuity": "pass"
+    },
+    "installation_record": ".factory/installation.json",
+    "report": ".factory/qualification/rc3-final.md",
+    "continuity": {
+      "status": "pass",
+      "basis": "owner-confirmed",
+      "confirmed_by": "Charles",
+      "confirmed_on": "2026-12-14",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/decisions/2026-12-14-rc3-continuity.json",
+        "https://github.com/chazillas/factory-first-install/blob/c68e94c9d5ebfa17f00f6b3c53fb384ab1f29ff7/.factory/product.json",
+        "https://github.com/chazillas/factory-first-install/blob/fc9d7ca62420d61a5d8f21fac3f81232d75ce630/.factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md"
+      ],
+      "detail": "Charles confirmed that an independent read-only conversation recovered product evolution, discovery evidence, the pending decision and delegated authority."
+    },
+    "rc3_duplicate_test": {
+      "status": "PASS",
+      "kind": "duplicate_test",
+      "source_run": 48824984241,
+      "attempt": 1,
+      "source_url": "https://github.com/chazillas/factory-first-install/actions/runs/48824984241",
+      "source_workflow": ".github/workflows/hosted-repair.yml",
+      "source_branch": "main",
+      "reporter_run": 49382085270,
+      "reporter_url": "https://github.com/chazillas/factory-first-install/actions/runs/49382085270",
+      "reporter_workflow": ".github/workflows/supervisor-receipt.yml",
+      "reporter_commit": "b4fc2310676c4b4b5248afe074aa42df133aaf8a",
+      "ordinary_comment_excluded": 7627172678,
+      "deliveries": [
+        {
+          "comment_id": 7712523360,
+          "webhook_delivery_id": "1abc5bdc-f7fb-11f1-9c5b-4fed56aafd48",
+          "receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712523360",
+          "record_url": "https://github.com/chazillas/factory-first-install/blob/7f74705f028a3d92c5831306bf3910cc6bfbfb67/.factory/deliveries/7712523360.json",
+          "created_at": "2026-12-14T20:15:27Z",
+          "supervisor_run_id": "3dc89485-6e00-832f-9a3a-4eca0a87d878"
+        },
+        {
+          "comment_id": 7712580209,
+          "webhook_delivery_id": "62a5f110-f7fb-11f1-96ce-6c8a3ffcd6fe",
+          "receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712580209",
+          "record_url": "https://github.com/chazillas/factory-first-install/blob/7f74705f028a3d92c5831306bf3910cc6bfbfb67/.factory/deliveries/7712580209.json",
+          "created_at": "2026-12-14T20:17:27Z",
+          "supervisor_run_id": "e0ed8e95-0de8-8329-a7c3-d3d850f1a6b2"
+        }
+      ],
+      "identical_body": true,
+      "verdict_count": 1,
+      "verdict_url": "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json",
+      "verdict_blob": "348449eb3ed04ec0d5081f90e481c6cab18ec802",
+      "additional_repair_runs": 0,
+      "additional_repair_attempts": 0,
+      "worker_starts": 0,
+      "deployments": 0,
+      "evidence": "https://github.com/chazillas/factory-first-install/blob/e396ed007ceb9991efc6c80a4a36de33952eb5e8/.factory/evidence/rc3-reporter-49382085270.json",
+      "chat_closed": "unobserved",
+      "notification_receipt": "unobserved",
+      "reconciliation": {
+        "date": "2026-12-14",
+        "source": "https://github.com/chazillas/factory-first-install/blob/6a3d3940d3829ee54fc09d2faf1212321f4907af/.factory/supervisor.json",
+        "qualification_record": ".factory/evidence/rc3-qualification.json",
+        "verified_against": "Both completed native callbacks, original PR comments, the unchanged preflight verdict and GitHub run and attempt history.",
+        "baseline_run_count": 22,
+        "observed_run_count": 24,
+        "additional_run_ids": [
+          49382085270,
+          49382482678
+        ],
+        "source_jobs": {
+          "baseline": "success",
+          "claim": "skipped",
+          "repair": "skipped",
+          "verify": "skipped",
+          "stage": "skipped"
+        }
+      }
+    },
+    "synthetic_history_audit": "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/evidence/rc3-synthetic-history-audit.json",
+    "additional_checks": {
+      "hosted_crash_recovery": "untested",
+      "fresh_plugin_import": "untested",
+      "independent_second_operator": "untested"
+    },
+    "authority": {
+      "paid_engineering": false,
+      "new_deployments": false,
+      "product_implementation": false,
+      "phase_4": false,
+      "repair_allowance": 0
+    }
   }
 }
