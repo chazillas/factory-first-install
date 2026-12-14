@@ -1,0 +1,65 @@
+{
+  "repository_id": 1492781449,
+  "source_run": 48824984241,
+  "attempt": 1,
+  "comment_id": 7712523360,
+  "receipt_url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712523360",
+  "webhook_delivery_id": "1abc5bdc-f7fb-11f1-9c5b-4fed56aafd48",
+  "wake_source": "native GitHub issue_comment.created on tracking PR #1",
+  "reporter_run": 49382085270,
+  "reporter_workflow": ".github/workflows/supervisor-receipt.yml",
+  "reporter_commit": "b4fc2310676c4b4b5248afe074aa42df133aaf8a",
+  "observed_at": "2026-12-14T20:25:21.899Z",
+  "delivery": "first",
+  "kind": "duplicate_test",
+  "receipt_body": "FACTORY_RECEIPT_V1\nrepository_id=1492781449\nsource_run=48824984241\nattempt=1\nreporter_run=49382085270\nkind=duplicate_test",
+  "verdict_path": ".factory/verdicts/1492781449-48824984241-1.json",
+  "verdict_blob": "348449eb3ed04ec0d5081f90e481c6cab18ec802",
+  "verdict_commit": "aa5de5806a95e638886e0bb1e46d92a41d74bde5",
+  "source_jobs": [
+    {
+      "id": 150123644520,
+      "name": "baseline",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150124136170,
+      "name": "claim",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150124136716,
+      "name": "repair",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150124138074,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 150124140233,
+      "name": "stage",
+      "status": "completed",
+      "conclusion": "skipped"
+    }
+  ],
+  "history_baseline_runs": 22,
+  "history_new_runs": [
+    49382085270,
+    49382482678
+  ],
+  "additional_repair_runs": 0,
+  "additional_repair_attempts": 0,
+  "worker_dispatches_by_supervisor": 0,
+  "additional_worker_starts": 0,
+  "deployments_by_supervisor": 0,
+  "additional_deployments": 0,
+  "duplicate_status": "awaiting_second_authenticated_delivery",
+  "chat_closed": "unobserved",
+  "notification_receipt": "unobserved"
+}
