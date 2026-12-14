@@ -85,12 +85,27 @@
         "evidence": "Matched the enabled plugin installation ID and package to the exact display name in its installed instructions."
       }
     },
-    "pending_decision": "I want to review the commission before engineering starts.",
+    "pending_decision": "Charles will review the six-session results and recommendation. A simulator prototype requires separate approval.",
     "engineering_authorized": false,
     "revised_commission": {
       "url": "https://github.com/chazillas/factory-first-install/blob/ca8f22fed8ce97108983e516455d748447a14742/.factory/outcomes/bed-bottleneck/designer-review/proposed-commission.md",
-      "paper_trial_status": "pending Charles’s approval",
-      "scoring_change_reason": "Requiring a lead to describe the displayed trend would favor the history card. Both groups earn recognition credit for connecting waiting patients to a check of staffed recovery-bed availability. Trend mentions and requests for extra staffing or capacity are scored separately."
-    }
+      "paper_trial_status": "approved for six shift leads, awaiting anonymous observations",
+      "scoring_change_reason": "Requiring a lead to describe the displayed trend would favor the history card. Both groups earn recognition credit for connecting waiting patients to a check of staffed recovery-bed availability. Trend mentions and requests for extra staffing or capacity are scored separately.",
+      "paper_trial_approval": {
+        "approved_by": "Charles",
+        "date": "2026-12-14",
+        "scope": "One six-person paper trial and scoring under the linked frozen commission.",
+        "participant_order": "Assign the next ID in session order. A shows the current count. B adds one hour of history. X is the growing replay and Y is the short-lived replay.",
+        "randomized_assignments": {
+          "P01": "A XY",
+          "P02": "B XY",
+          "P03": "B YX",
+          "P04": "B XY",
+          "P05": "A XY",
+          "P06": "A YX"
+        }
+      }
+    },
+    "simulator_prototype_authorized": false
   }
 }
