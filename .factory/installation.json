@@ -44,7 +44,7 @@
         "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json",
         "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/deliveries/7627172678.json"
       ],
-      "detail": "Reconciled two existing native preflights against actual jobs and bot comments. Both delivered. Baselines failed then passed. No new ordinary repair trigger."
+      "detail": "Ordinary preflights match source verdicts."
     },
     "duplicate_delivery": {
       "status": "pass",
@@ -59,7 +59,7 @@
         "https://github.com/chazillas/factory-first-install/blob/7f74705f028a3d92c5831306bf3910cc6bfbfb67/.factory/deliveries/7712580209.json",
         "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json"
       ],
-      "detail": "RC3 reporter produced two identical duplicate_test comments with distinct authenticated native delivery IDs. Both supervisor callbacks completed and linked one unchanged verdict. Actual run history and jobs show zero additional repair runs, attempts, worker starts or deployments. Ordinary comment 7627172678 was excluded. Browser closure and notification receipt remain unobserved."
+      "detail": "Two distinct deliveries reused one unchanged verdict without extra work."
     },
     "recovery_drill": {
       "status": "pass",
