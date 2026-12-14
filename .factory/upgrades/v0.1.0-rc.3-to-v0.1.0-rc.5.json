@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "release": "v0.1.0-rc.3",
+  "source_sha": "1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58",
+  "repository_id": 1492781449,
+  "checks": {
+    "hosted": {
+      "status": "pass",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/actions/runs/49382482678",
+        "https://github.com/chazillas/factory-first-install/blob/c68e94c9d5ebfa17f00f6b3c53fb384ab1f29ff7/.factory/product.json",
+        "https://github.com/chazillas/factory-first-install/actions/runs/48805989086"
+      ],
+      "detail": "Exact product revision c68e94c9d5ebfa17f00f6b3c53fb384ab1f29ff7 verified on GitHub Actions. Prior guided fixtures produced 18 and 19."
+    },
+    "designer": {
+      "status": "pass",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/specialists.json",
+        "https://github.com/chazillas/factory-first-install/blob/078335c0e886dd9e64e7b25606d7d1e861d05127/.factory/outcomes/bed-bottleneck/designer-review/assignment.md",
+        "https://github.com/chazillas/factory-first-install/blob/951db95225852d592456de420cad43d6b47c8d8e/.factory/outcomes/bed-bottleneck/designer-review/response.md"
+      ],
+      "detail": "Reused the verified installed package and one prior supervisor-initiated isolated review."
+    },
+    "sandbox": {
+      "status": "pass",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/actions/runs/48824810128",
+        "https://github.com/chazillas/factory-first-install/actions/runs/48824984241",
+        "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/qualification/workspace-sandbox-48824984241.json"
+      ],
+      "detail": "Initial bubblewrap failure retained. Subsequent workspace-write marker check passed with CLI 0.177.1 on Ubuntu 24.04."
+    },
+    "ordinary_delivery": {
+      "status": "pass",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/evidence/rc3-qualification.json",
+        "https://github.com/chazillas/factory-first-install/actions/runs/48824810128",
+        "https://github.com/chazillas/factory-first-install/actions/runs/48824856001",
+        "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824810128-1.json",
+        "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/deliveries/7627131984.json",
+        "https://github.com/chazillas/factory-first-install/actions/runs/48824984241",
+        "https://github.com/chazillas/factory-first-install/actions/runs/48825130939",
+        "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json",
+        "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/deliveries/7627172678.json"
+      ],
+      "detail": "Reconciled two existing native preflights against actual jobs and bot comments. Both delivered. Baselines failed then passed. No new ordinary repair trigger."
+    },
+    "duplicate_delivery": {
+      "status": "pass",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/df84820677cc3437de1d78699973958ff07ef9aa/.factory/supervisor.json",
+        "https://github.com/chazillas/factory-first-install/blob/e396ed007ceb9991efc6c80a4a36de33952eb5e8/.factory/evidence/rc3-reporter-49382085270.json",
+        "https://github.com/chazillas/factory-first-install/actions/runs/49382085270",
+        "https://github.com/chazillas/factory-first-install/actions/runs/48824984241",
+        "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712523360",
+        "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712580209",
+        "https://github.com/chazillas/factory-first-install/blob/7f74705f028a3d92c5831306bf3910cc6bfbfb67/.factory/deliveries/7712523360.json",
+        "https://github.com/chazillas/factory-first-install/blob/7f74705f028a3d92c5831306bf3910cc6bfbfb67/.factory/deliveries/7712580209.json",
+        "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json"
+      ],
+      "detail": "RC3 reporter produced two identical duplicate_test comments with distinct authenticated native delivery IDs. Both supervisor callbacks completed and linked one unchanged verdict. Actual run history and jobs show zero additional repair runs, attempts, worker starts or deployments. Ordinary comment 7627172678 was excluded. Browser closure and notification receipt remain unobserved."
+    },
+    "recovery_drill": {
+      "status": "pass",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/evidence/rc3-qualification.json",
+        "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/scripts/recovery-drill.py"
+      ],
+      "detail": "Local simulation only. Zero additional starts at both interruption points."
+    },
+    "independent_verification": {
+      "status": "pass",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/actions/runs/48828086996/job/150136257192",
+        "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48828086996-1.json"
+      ],
+      "detail": "Prior approved replacement passed independent reconstruction, scope check, build and all 19 presenter links."
+    },
+    "staging": {
+      "status": "pass",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/actions/runs/48828086996/job/150137219532",
+        "https://chazillas.github.io/factory-first-install/candidate-tree.txt",
+        "https://chazillas.github.io/factory-first-install/?renderer=2d#case?beat=19"
+      ],
+      "detail": "Live marker b4250a3009085db47da3d7e42ca106fde941f623 matched the stage log. Step 19 of 19 reopened on December 14. No redeployment."
+    },
+    "continuity": {
+      "status": "pass",
+      "basis": "owner-confirmed",
+      "confirmed_by": "Charles",
+      "confirmed_on": "2026-12-14",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/decisions/2026-12-14-rc3-continuity.json",
+        "https://github.com/chazillas/factory-first-install/blob/c68e94c9d5ebfa17f00f6b3c53fb384ab1f29ff7/.factory/product.json",
+        "https://github.com/chazillas/factory-first-install/blob/fc9d7ca62420d61a5d8f21fac3f81232d75ce630/.factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md"
+      ],
+      "detail": "Charles confirmed that an independent read-only conversation recovered product evolution, discovery evidence, the pending decision and delegated authority."
+    }
+  },
+  "repository": "chazillas/factory-first-install",
+  "installed_on": "2026-12-14",
+  "starter": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/START-HERE.md",
+  "prior_main": "e392ffc57cc3626426a8e2ce16823bf3e504f7b8",
+  "product": ".factory/product.json",
+  "supervisor": ".factory/supervisor.json",
+  "specialists": ".factory/specialists.json",
+  "decision": "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/decisions/2026-12-14-rc3.json",
+  "startup": "On resume read .factory/installation.json and .factory/product.json in chazillas/factory-first-install and load https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/product-supervisor/SKILL.md from the recorded factory release. Read .factory/specialists.json and .factory/supervisor.json before acting.",
+  "operating_instructions": {
+    "commission-engineering": {
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/commission-engineering/SKILL.md",
+      "blob_sha": "1be9b0ae8189da92152b4134814efeec16f73da7"
+    },
+    "factory-recovery": {
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/factory-recovery/SKILL.md",
+      "blob_sha": "f72314c16bc27edccaba830049e3746e5aace568"
+    },
+    "final-product-review": {
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/final-product-review/SKILL.md",
+      "blob_sha": "e99e799a37e33abdebda79c9577ae9f978fcd789"
+    },
+    "independent-acceptance": {
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/independent-acceptance/SKILL.md",
+      "blob_sha": "6f8954128e808c47690a6867ced1dafd00ad4a73"
+    },
+    "product-discovery": {
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/product-discovery/SKILL.md",
+      "blob_sha": "9a0d7bc70dbbd10d890442499e336d41847f86c3"
+    },
+    "product-memory": {
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/product-memory/SKILL.md",
+      "blob_sha": "6fbef388348c6cd7889ba8028f4256b770f1ed0f"
+    },
+    "product-supervisor": {
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/product-supervisor/SKILL.md",
+      "blob_sha": "ed06e64a1f1ee66de9c9d4789b431f6f7c1a80db"
+    },
+    "specialist-consultation": {
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/specialist-consultation/SKILL.md",
+      "blob_sha": "ca9df6985ce4ca6bc1e4566e454120ef6ba638d6"
+    },
+    "synthetic-validation": {
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/synthetic-validation/SKILL.md",
+      "blob_sha": "945a812476d230b9422d496accc35351cf3c7d0f"
+    }
+  },
+  "reporter": {
+    "workflow": "https://github.com/chazillas/factory-first-install/blob/b4fc2310676c4b4b5248afe074aa42df133aaf8a/.github/workflows/supervisor-receipt.yml",
+    "template": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/templates/supervisor-receipt.yml",
+    "blob_sha": "c09d1b3210d94234e0a01bbb30861263e7e2c112",
+    "tracking_pr": 1,
+    "variable": "FACTORY_TRACKING_PR",
+    "subscription_id": "Automation_542ebed01bec81919cb72d8867ac4107"
+  },
+  "authority": {
+    "paid_engineering": false,
+    "new_deployments": false,
+    "product_implementation": false,
+    "phase_4": false,
+    "repair_allowance": 0
+  },
+  "additional_checks": {
+    "hosted_crash_recovery": "untested",
+    "fresh_plugin_import": "untested",
+    "independent_second_operator": "untested"
+  },
+  "qualification": {
+    "status": "pass",
+    "date": "2026-12-14",
+    "scope": "Nine installation checks for this existing sandbox",
+    "report": ".factory/qualification/rc3-final.md",
+    "evidence": ".factory/evidence/rc3-qualification.json",
+    "owner_confirmation": "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/decisions/2026-12-14-rc3-continuity.json",
+    "synthetic_history_audit": "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/evidence/rc3-synthetic-history-audit.json"
+  }
+}

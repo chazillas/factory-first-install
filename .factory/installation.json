@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "release": "v0.1.0-rc.3",
-  "source_sha": "1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58",
+  "release": "v0.1.0-rc.5",
+  "source_sha": "4715ce91e576e425cc5315342014c7fc067db12d",
   "repository_id": 1492781449,
   "checks": {
     "hosted": {
@@ -87,63 +87,56 @@
       "detail": "Live marker b4250a3009085db47da3d7e42ca106fde941f623 matched the stage log. Step 19 of 19 reopened on December 14. No redeployment."
     },
     "continuity": {
-      "status": "pass",
-      "basis": "owner-confirmed",
-      "confirmed_by": "Charles",
-      "confirmed_on": "2026-12-14",
-      "evidence": [
-        "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/decisions/2026-12-14-rc3-continuity.json",
-        "https://github.com/chazillas/factory-first-install/blob/c68e94c9d5ebfa17f00f6b3c53fb384ab1f29ff7/.factory/product.json",
-        "https://github.com/chazillas/factory-first-install/blob/fc9d7ca62420d61a5d8f21fac3f81232d75ce630/.factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md"
-      ],
-      "detail": "Charles confirmed that an independent read-only conversation recovered product evolution, discovery evidence, the pending decision and delegated authority."
+      "status": "untested",
+      "evidence": [],
+      "detail": "Confirm independently at the next milestone."
     }
   },
   "repository": "chazillas/factory-first-install",
   "installed_on": "2026-12-14",
-  "starter": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/START-HERE.md",
+  "starter": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/START-HERE.md",
   "prior_main": "e392ffc57cc3626426a8e2ce16823bf3e504f7b8",
   "product": ".factory/product.json",
   "supervisor": ".factory/supervisor.json",
   "specialists": ".factory/specialists.json",
   "decision": "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/decisions/2026-12-14-rc3.json",
-  "startup": "On resume read .factory/installation.json and .factory/product.json in chazillas/factory-first-install and load https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/product-supervisor/SKILL.md from the recorded factory release. Read .factory/specialists.json and .factory/supervisor.json before acting.",
+  "startup": "Resume chazillas/factory-first-install from .factory/installation.json, product.json, specialists.json and supervisor.json under .factory. Read https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/product-supervisor/SKILL.md. Preserve the notification destination.",
   "operating_instructions": {
     "commission-engineering": {
-      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/commission-engineering/SKILL.md",
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/commission-engineering/SKILL.md",
       "blob_sha": "1be9b0ae8189da92152b4134814efeec16f73da7"
     },
     "factory-recovery": {
-      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/factory-recovery/SKILL.md",
-      "blob_sha": "f72314c16bc27edccaba830049e3746e5aace568"
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/factory-recovery/SKILL.md",
+      "blob_sha": "4382d5037d0ac56a4ec2171f8155cdba43eda312"
     },
     "final-product-review": {
-      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/final-product-review/SKILL.md",
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/final-product-review/SKILL.md",
       "blob_sha": "e99e799a37e33abdebda79c9577ae9f978fcd789"
     },
     "independent-acceptance": {
-      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/independent-acceptance/SKILL.md",
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/independent-acceptance/SKILL.md",
       "blob_sha": "6f8954128e808c47690a6867ced1dafd00ad4a73"
     },
     "product-discovery": {
-      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/product-discovery/SKILL.md",
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/product-discovery/SKILL.md",
       "blob_sha": "9a0d7bc70dbbd10d890442499e336d41847f86c3"
     },
     "product-memory": {
-      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/product-memory/SKILL.md",
-      "blob_sha": "6fbef388348c6cd7889ba8028f4256b770f1ed0f"
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/product-memory/SKILL.md",
+      "blob_sha": "a3ae6f033f888aaa963702cf8133f1c645cda796"
     },
     "product-supervisor": {
-      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/product-supervisor/SKILL.md",
-      "blob_sha": "ed06e64a1f1ee66de9c9d4789b431f6f7c1a80db"
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/product-supervisor/SKILL.md",
+      "blob_sha": "fc215432433cc8b378753df11f3e91e95778c634"
     },
     "specialist-consultation": {
-      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/specialist-consultation/SKILL.md",
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/specialist-consultation/SKILL.md",
       "blob_sha": "ca9df6985ce4ca6bc1e4566e454120ef6ba638d6"
     },
     "synthetic-validation": {
-      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/1aad80f6fcf1eb52f8f69bbc25d499a7987c4d58/skills/synthetic-validation/SKILL.md",
-      "blob_sha": "945a812476d230b9422d496accc35351cf3c7d0f"
+      "source": "https://github.com/chazillas/auto-prod-eng-factory/blob/4715ce91e576e425cc5315342014c7fc067db12d/skills/synthetic-validation/SKILL.md",
+      "blob_sha": "8e01386853e0e41c44b69af5656191a24196983b"
     }
   },
   "reporter": {
@@ -164,15 +157,18 @@
   "additional_checks": {
     "hosted_crash_recovery": "untested",
     "fresh_plugin_import": "untested",
-    "independent_second_operator": "untested"
+    "independent_second_operator": "untested",
+    "rc5_automatic_delivery": {
+      "status": "untested",
+      "evidence": []
+    }
   },
   "qualification": {
-    "status": "pass",
-    "date": "2026-12-14",
-    "scope": "Nine installation checks for this existing sandbox",
-    "report": ".factory/qualification/rc3-final.md",
-    "evidence": ".factory/evidence/rc3-qualification.json",
-    "owner_confirmation": "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/decisions/2026-12-14-rc3-continuity.json",
-    "synthetic_history_audit": "https://github.com/chazillas/factory-first-install/blob/ef5393325fbad8058a2f776a1d9010e2ca0d58ff/.factory/evidence/rc3-synthetic-history-audit.json"
-  }
+    "status": "pending",
+    "previous": ".factory/upgrades/v0.1.0-rc.3-to-v0.1.0-rc.5.json"
+  },
+  "upgrade_history": [
+    ".factory/upgrades/v0.1.0-rc.3-to-v0.1.0-rc.5.json"
+  ],
+  "carried_checks_from": "v0.1.0-rc.3"
 }
