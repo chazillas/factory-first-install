@@ -61,7 +61,13 @@
     "pending_decision": "Charles to review the proposed two-case workflow walkthrough. Simulator prototyping and engineering require separate approval.",
     "engineering_authorized": false,
     "simulator_prototype_authorized": false,
-    "discovery_finding": "The same 74% queue forecast led to opposite effects from an earlier recovery start. In 81 individually feasible replays the median net change in waiting was zero. Fourteen reduced total waiting without longer downstream waits or later completion for anyone. Results depended on the next service’s hours and hindsight."
+    "discovery_finding": "The same 74% queue forecast led to opposite effects from an earlier recovery start. In 81 individually feasible replays the median net change in waiting was zero. Fourteen reduced total waiting without longer downstream waits or later completion for anyone. Results depended on the next service’s hours and hindsight.",
+    "id": "proactive-bottleneck-prevention",
+    "original_request": "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/outcomes/proactive-bottleneck-prevention/v1/request.md",
+    "unresolved_questions": [
+      "Can the recovery lead and placement coordinator verify staffed availability, holds and the downstream service window before arrival, and identify an action that improves on current coordination?"
+    ],
+    "installation_decision": "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/decisions/2026-12-14-rc3.json"
   },
   "previous_outcomes": [
     {
