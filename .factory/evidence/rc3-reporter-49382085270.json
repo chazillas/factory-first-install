@@ -1,0 +1,139 @@
+{
+  "release": "v0.1.0-rc.3",
+  "reporter_run": 49382085270,
+  "reporter_url": "https://github.com/chazillas/factory-first-install/actions/runs/49382085270",
+  "kind": "duplicate_test",
+  "source_run": 48824984241,
+  "attempt": 1,
+  "ordinary_comment_excluded": 7627172678,
+  "source_url": "https://github.com/chazillas/factory-first-install/actions/runs/48824984241",
+  "verdict_url": "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json",
+  "verdict_path": ".factory/verdicts/1492781449-48824984241-1.json",
+  "verdict_blob": "348449eb3ed04ec0d5081f90e481c6cab18ec802",
+  "receipts": [
+    {
+      "comment_id": 7712523360,
+      "url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712523360",
+      "created_at": "2026-12-14T20:15:27Z"
+    },
+    {
+      "comment_id": 7712580209,
+      "url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712580209",
+      "created_at": "2026-12-14T20:17:27Z"
+    }
+  ],
+  "identical_body": "FACTORY_RECEIPT_V1\nrepository_id=1492781449\nsource_run=48824984241\nattempt=1\nreporter_run=49382085270\nkind=duplicate_test",
+  "observed_supervisor_run_ids": [
+    "3dc89485-6e00-832f-9a3a-4eca0a87d878",
+    "e0ed8e95-0de8-8329-a7c3-d3d850f1a6b2"
+  ],
+  "chat_closed": "unobserved",
+  "notification_receipt": "unobserved",
+  "baseline_run_count": 22,
+  "new_runs": [
+    49382085270,
+    49382482678
+  ],
+  "inspected_attempts": [
+    {
+      "id": 49382482678,
+      "attempt": 1,
+      "workflow": ".github/workflows/factory-install.yml",
+      "conclusion": "success",
+      "job_ids": [
+        151984587434
+      ]
+    },
+    {
+      "id": 49382085270,
+      "attempt": 1,
+      "workflow": ".github/workflows/supervisor-receipt.yml",
+      "conclusion": "success",
+      "job_ids": [
+        151983189183
+      ]
+    },
+    {
+      "id": 48828086996,
+      "attempt": 1,
+      "workflow": ".github/workflows/hosted-repair.yml",
+      "conclusion": "success",
+      "job_ids": [
+        150134717798,
+        150135634676,
+        150135782848,
+        150136257192,
+        150137219532
+      ]
+    },
+    {
+      "id": 48824984241,
+      "attempt": 1,
+      "workflow": ".github/workflows/hosted-repair.yml",
+      "conclusion": "success",
+      "job_ids": [
+        150123644520,
+        150124136170,
+        150124136716,
+        150124138074,
+        150124140233
+      ]
+    },
+    {
+      "id": 48824810128,
+      "attempt": 1,
+      "workflow": ".github/workflows/hosted-repair.yml",
+      "conclusion": "failure",
+      "job_ids": [
+        150123023813,
+        150123151568,
+        150123152891,
+        150123153594,
+        150123154562
+      ]
+    },
+    {
+      "id": 48811554853,
+      "attempt": 1,
+      "workflow": ".github/workflows/hosted-repair.yml",
+      "conclusion": "failure",
+      "job_ids": [
+        150075967903,
+        150076766086,
+        150076829918,
+        150077048597,
+        150077049300
+      ]
+    },
+    {
+      "id": 48807211838,
+      "attempt": 1,
+      "workflow": ".github/workflows/hosted-repair.yml",
+      "conclusion": "success",
+      "job_ids": [
+        150060708135,
+        150061353044,
+        150061354561,
+        150061355523,
+        150061356368
+      ]
+    },
+    {
+      "id": 48807112899,
+      "attempt": 1,
+      "workflow": ".github/workflows/hosted-repair.yml",
+      "conclusion": "success",
+      "job_ids": [
+        150060357263,
+        150061251094,
+        150061251770,
+        150061253986,
+        150061254097
+      ]
+    }
+  ],
+  "additional_repair_runs": 0,
+  "additional_repair_attempts": 0,
+  "additional_worker_starts": 0,
+  "additional_deployments": 0
+}
