@@ -47,16 +47,19 @@
       "detail": "Reconciled two existing native preflights against actual jobs and bot comments. Both delivered. Baselines failed then passed. No new ordinary repair trigger."
     },
     "duplicate_delivery": {
-      "status": "blocked",
+      "status": "pass",
       "evidence": [
-        "https://github.com/chazillas/factory-first-install/blob/2533fda809dcf8546e9561c42fd1ddc6677cd7f5/.factory/supervisor.json",
+        "https://github.com/chazillas/factory-first-install/blob/df84820677cc3437de1d78699973958ff07ef9aa/.factory/supervisor.json",
         "https://github.com/chazillas/factory-first-install/blob/e396ed007ceb9991efc6c80a4a36de33952eb5e8/.factory/evidence/rc3-reporter-49382085270.json",
         "https://github.com/chazillas/factory-first-install/actions/runs/49382085270",
+        "https://github.com/chazillas/factory-first-install/actions/runs/48824984241",
         "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712523360",
         "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712580209",
+        "https://github.com/chazillas/factory-first-install/blob/7f74705f028a3d92c5831306bf3910cc6bfbfb67/.factory/deliveries/7712523360.json",
+        "https://github.com/chazillas/factory-first-install/blob/7f74705f028a3d92c5831306bf3910cc6bfbfb67/.factory/deliveries/7712580209.json",
         "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json"
       ],
-      "detail": "Reporter passed. Both supervisor runs started. Awaiting authenticated delivery records before confirming end-to-end deduplication. Preserve the ordinary verdict. Browser closure and notification receipt unobserved."
+      "detail": "RC3 reporter produced two identical duplicate_test comments with distinct authenticated native delivery IDs. Both supervisor callbacks completed and linked one unchanged verdict. Actual run history and jobs show zero additional repair runs, attempts, worker starts or deployments. Ordinary comment 7627172678 was excluded. Browser closure and notification receipt remain unobserved."
     },
     "recovery_drill": {
       "status": "pass",
