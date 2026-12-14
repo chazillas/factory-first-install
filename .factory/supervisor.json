@@ -54,6 +54,41 @@
         "verify",
         "stage"
       ]
+    },
+    "rc3_duplicate_test": {
+      "status": "BLOCKED",
+      "kind": "duplicate_test",
+      "source_run": 48824984241,
+      "attempt": 1,
+      "reporter_run": 49382085270,
+      "reporter_url": "https://github.com/chazillas/factory-first-install/actions/runs/49382085270",
+      "verdict_url": "https://github.com/chazillas/factory-first-install/blob/e392ffc57cc3626426a8e2ce16823bf3e504f7b8/.factory/verdicts/1492781449-48824984241-1.json",
+      "verdict_blob": "348449eb3ed04ec0d5081f90e481c6cab18ec802",
+      "ordinary_comment_excluded": 7627172678,
+      "deliveries": [
+        {
+          "comment_id": 7712523360,
+          "url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712523360",
+          "created_at": "2026-12-14T20:15:27Z",
+          "webhook_delivery_id": null
+        },
+        {
+          "comment_id": 7712580209,
+          "url": "https://github.com/chazillas/factory-first-install/pull/1#issuecomment-7712580209",
+          "created_at": "2026-12-14T20:17:27Z",
+          "webhook_delivery_id": null
+        }
+      ],
+      "identical_body": true,
+      "verdict_count": 1,
+      "additional_repair_runs": 0,
+      "additional_repair_attempts": 0,
+      "worker_starts": 0,
+      "deployments": 0,
+      "evidence": "https://github.com/chazillas/factory-first-install/blob/e396ed007ceb9991efc6c80a4a36de33952eb5e8/.factory/evidence/rc3-reporter-49382085270.json",
+      "chat_closed": "unobserved",
+      "notification_receipt": "unobserved",
+      "outstanding": "Await native webhook records. Reconcile after both supervisor runs complete. Do not dispatch another test."
     }
   },
   "test": {
