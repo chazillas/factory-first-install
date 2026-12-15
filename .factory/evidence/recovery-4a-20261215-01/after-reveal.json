@@ -1,0 +1,15 @@
+{
+  "experiment_id": "recovery-4a-20261215-01",
+  "evidence_type": "Synthetic debrief, collected after all pre-reveal answers were locked. Excluded from scoring.",
+  "locked": "https://github.com/chazillas/factory-first-install/blob/061eee8e731619d630a0900f4b208e874c03c0d5/.factory/evidence/recovery-4a-20261215-01/before-reveal.json",
+  "prompts": {
+    "A": "Decisions locked. In the simulation the next service closed at 18:00. With an earlier recovery start the first person would have been ready at 18:05 the following day. Total waiting across episodes rose by 52 patient-minutes. Which facts could you actually have learned at 10:00, and what depended on hindsight? Name one thing to test with real staff. Same constraints. Return only your response in at most 55 words.",
+    "B": "Decisions locked. In the simulation the next service closed at 18:00. With an earlier recovery start the first person would have been ready at 17:03 the following day. Total waiting across episodes fell by 25.52 patient-hours. Which facts could you actually have learned at 10:00, and what depended on hindsight? Name one thing to test with real staff. Same constraints. Return only your response in at most 55 words."
+  },
+  "responses": {
+    "AL": "At 10:00, I could have checked staffing and suitability and asked whether the 18:00 closure was scheduled. What staff knew then is unknown. The 18:05 next-day readiness under an earlier start and the 52 additional patient-minutes came from hindsight. I’d test whether staff could identify the missed cutoff risk before handoff.",
+    "AP": "At 10:00 I could have checked staffing, arrival estimates and whether the receiving service had a known 18:00 cutoff. Actual closure, next-day readiness at 18:05 under an earlier start and the 52 additional patient-minutes were hindsight. I’d test whether placement staff can confirm the receiving cutoff before the first handoff.",
+    "BL": "At 10:00 I could have checked staffing, handoff timing and scheduled receiving hours, assuming those were available. Actual closure, readiness at 17:03 the following day under an earlier start, and the 25.52 patient-hours saved depended on hindsight. I’d test whether staff can confirm onward acceptance before the first handoff.",
+    "BP": "At 10:00, I could have checked staffed places, planned handoffs and any published closing time. Actual closure at 18:00, next-day readiness at 17:03 under an earlier start and the 25.52 patient-hours saved were simulation outcomes. I’d test whether placement can obtain a timely receiving decision from the authorized lead."
+  }
+}
