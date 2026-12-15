@@ -1,0 +1,54 @@
+{
+  "training_cases": 3624,
+  "training_by_option": {
+    "count": 7248,
+    "strict": 99,
+    "displaced": 2088
+  },
+  "eligible": {
+    "p6": 1875,
+    "base": 1790,
+    "late": 1790
+  },
+  "features": [
+    "hour",
+    "occ",
+    "arrivals",
+    "urgent",
+    "medical",
+    "half",
+    "busyDown",
+    "waitingDown",
+    "occ0.5",
+    "queue0.5",
+    "occ1",
+    "queue1",
+    "over12",
+    "over18",
+    "over22",
+    "over23",
+    "over24",
+    "over25",
+    "over26",
+    "age0",
+    "age1",
+    "age2",
+    "age3",
+    "eta0",
+    "urgent0",
+    "medical0",
+    "eta1",
+    "urgent1",
+    "medical1"
+  ],
+  "sha256": {
+    "hospital-sim.ts": "785fee82c42824120dcfcf2848530806aab5efb6b758d9e59c7fbe50abead42a",
+    "generate.mjs": "10f178b1efecd081a45ff66ba9a5f7984abe40605d05164721c0ded86906cf9d",
+    "choose.py": "9b8a2e2a9e634a463ee02b5ab76d98ddab0cd46989056febf171db616a26de9e",
+    "train1.ndjson": "7624a624c5a245fc5ab188fe049d677a16bed90438fec4a0c09236a6d3321a50",
+    "train2001.ndjson": "7a6fdd1d6df6fb1348043288a09089225219c030c3e3fcf47820961049b6c8f5",
+    "blind4001.ndjson": "89a28fed8f6c21669f7d5a92f84654c6c26c5df9b2d3a81432b80ab2fce3d0e4",
+    "blind5001.ndjson": "421341712b623b0ccd83f7321f7c07fa665c8c136ba16e6d36aac9c7f3732fc7",
+    "locked.csv": "2341bdf5b325a5a2a2ac71a6833fa5c34bfda836e76f210d4344a5b7228ef81d"
+  }
+}
