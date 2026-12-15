@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-15",
+  "owner": "Charles",
+  "outcome_id": "proactive-bottleneck-prevention",
+  "request": "Ok great, I **authorize the corrected Phase 4B synthetic intervention-selection experiment**",
+  "original_recommendation": "Can AI identify beneficial interventions using only information available at the moment of decision?",
+  "correction": "The Phase 3 chat proposed an intervention-selection test. The saved record instead proposed a workflow walkthrough. The completed 4A rehearsal answered the latter question about message wording. Keep it as separate evidence. Restore the original selection question under the working vision Hospital Flow Intelligence.",
+  "reason": "Warnings with the same risk had opposite effects. Compare an AI decision, simple rule, unchanged plan and hindsight on unseen cases.",
+  "prior_product": "https://github.com/chazillas/factory-first-install/blob/1fc9a58cb30edd36768fa581cafee5e0085fae56/.factory/product.json",
+  "prior_rehearsal": "https://github.com/chazillas/factory-first-install/blob/d9e8707b65cb6ba451eac6e6ca0b79f6989361ae/.factory/outcomes/proactive-bottleneck-prevention/v1/phase-4a/rehearsal.md",
+  "approved_scope": "One corrected synthetic discovery experiment only. No standing authority.",
+  "protocol": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/protocol.md",
+  "experiment_id": "recovery-4b-20261215-01",
+  "limits": "Real staff workflow validation is deferred to Phase 4C. No staff outreach, simulator prototype, implementation, deployment, paid workers, authority or notification change."
+}
