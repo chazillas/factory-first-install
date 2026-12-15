@@ -5,7 +5,7 @@
   "current_outcome": {
     "name": "Proactive recovery-bed bottleneck prevention",
     "version": "v1",
-    "status": "Phase 4A synthetic rehearsal complete. Revise the alert. Phase 4B human workflow validation awaits owner approval.",
+    "status": "Corrected Phase 4B synthetic intervention selection complete. Candidate did not qualify. Awaiting owner review.",
     "owner_decision": "Charles selected proactive prevention as the next discovery priority. Retain the history card as a comparison baseline.",
     "commission": "https://github.com/chazillas/factory-first-install/blob/e975a26610eb001aa84a7ad334dce16a6152d6be/.factory/outcomes/proactive-bottleneck-prevention/v1/commission.md",
     "baseline": "https://github.com/chazillas/factory-first-install/blob/ca8f22fed8ce97108983e516455d748447a14742/.factory/outcomes/bed-bottleneck/designer-review/proposed-commission.md",
@@ -57,8 +57,8 @@
       "forecast_evaluation": "https://github.com/chazillas/factory-first-install/blob/8c11f37b54407b14d0f1fc50e519f691fc46bc49/.factory/outcomes/proactive-bottleneck-prevention/v1/forecast-evaluation.md",
       "intervention_discovery": "https://github.com/chazillas/factory-first-install/blob/fc9d7ca62420d61a5d8f21fac3f81232d75ce630/.factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md"
     },
-    "next_question": "Can staff already verify holds and the receiving window in time on an existing request, and what useful check would the prompt add?",
-    "pending_decision": "Charles to decide whether to authorize a focused Phase 4B walkthrough with one recovery shift lead and one placement coordinator. No outreach, prototype or engineering approved.",
+    "next_question": "Before another selection test, can information available at decision time distinguish arrivals that would already start immediately and reveal downstream displacement risk?",
+    "pending_decision": "Charles to review the result and decide whether to pursue an information-value study. Phase 4C human validation, outreach, prototype, engineering and deployment remain deferred.",
     "engineering_authorized": false,
     "simulator_prototype_authorized": false,
     "discovery_finding": "The same 74% queue forecast led to opposite effects from an earlier recovery start. In 81 individually feasible replays the median net change in waiting was zero. Fourteen reduced total waiting without longer downstream waits or later completion for anyone. Results depended on the next service’s hours and hindsight.",
@@ -66,7 +66,8 @@
     "original_request": "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/outcomes/proactive-bottleneck-prevention/v1/request.md",
     "unresolved_questions": [
       "Can the recovery lead and placement coordinator verify staffed availability, holds and the downstream service window before arrival, and identify an action that improves on current coordination?",
-      "Can staff already verify holds and the receiving window in time on an existing request, and what useful check would the prompt add?"
+      "Can staff already verify holds and the receiving window in time on an existing request, and what useful check would the prompt add?",
+      "Before another selection test, can information available at decision time distinguish arrivals that would already start immediately and reveal downstream displacement risk?"
     ],
     "installation_decision": "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/decisions/2026-12-14-rc3.json",
     "phase_4a": {
@@ -77,7 +78,18 @@
       "authorization": "One synthetic rehearsal completed. No ongoing authority.",
       "finding": "Both pairs added a receiving-service check. Neither explicitly checked holds or reservations. No unsupported assignment was proposed."
     },
-    "phase_4b_authorized": false
+    "phase_4b_authorized": false,
+    "phase_4b": {
+      "id": "recovery-4b-20261215-01",
+      "scope": "Synthetic intervention selection. Supersedes the earlier proposed use of 4B for human validation.",
+      "decision": "https://github.com/chazillas/factory-first-install/blob/bfbc8aa3ab68319fc328b9cb12ea3b2755afbf5a/.factory/decisions/2026-12-15-phase-4b.json",
+      "report": "https://github.com/chazillas/factory-first-install/blob/cbfdfa806b3ef425a255f32afea79ab506a7c099/.factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/results.md",
+      "verdict": "Failed to qualify. Effect of executed interventions inconclusive because neither proposal changed a start.",
+      "finding": "The frozen policy proposed two moves in 1,790 eligible scenarios. Zero hours saved, 29 strict opportunities missed. Removing abstention exposed 96 scenarios with urgent delays.",
+      "working_name": "Hospital Flow Intelligence",
+      "authorization": "Completed one synthetic experiment. No continuing authority."
+    },
+    "phase_4c_authorized": false
   },
   "previous_outcomes": [
     {
@@ -220,6 +232,36 @@
         "No staff, verified local data, measured response times or patient effects"
       ],
       "decision_impact": "Revise the wording to surface unknown holds and test for duplication before considering a forecast. Human review remains pending."
+    },
+    {
+      "id": "recovery-4b-20261215-01",
+      "outcome_id": "proactive-bottleneck-prevention",
+      "date": "2026-12-15",
+      "protocol_revision": "bfbc8aa3ab68319fc328b9cb12ea3b2755afbf5a",
+      "protocol": "https://github.com/chazillas/factory-first-install/blob/bfbc8aa3ab68319fc328b9cb12ea3b2755afbf5a/.factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/protocol.md",
+      "approval": "https://github.com/chazillas/factory-first-install/blob/bfbc8aa3ab68319fc328b9cb12ea3b2755afbf5a/.factory/decisions/2026-12-15-phase-4b.json",
+      "evidence_type": "synthetic simulator experiment with held-out machine learning policy",
+      "status": "completed",
+      "verdict": "failed to qualify",
+      "report": "https://github.com/chazillas/factory-first-install/blob/cbfdfa806b3ef425a255f32afea79ab506a7c099/.factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/results.md",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/8469166d82db30c2090aaa513328d2e93608dcd5/.factory/evidence/recovery-4b-20261215-01/locked.csv",
+        "https://github.com/chazillas/factory-first-install/blob/8469166d82db30c2090aaa513328d2e93608dcd5/.factory/evidence/recovery-4b-20261215-01/lock.json",
+        "https://github.com/chazillas/factory-first-install/blob/8675e2d7bdb5baefa83bb9eca4111d2974339460/.factory/evidence/recovery-4b-20261215-01/outcomes.csv",
+        "https://github.com/chazillas/factory-first-install/blob/8675e2d7bdb5baefa83bb9eca4111d2974339460/.factory/evidence/recovery-4b-20261215-01/metrics.json",
+        "https://github.com/chazillas/factory-first-install/blob/8675e2d7bdb5baefa83bb9eca4111d2974339460/.factory/evidence/recovery-4b-20261215-01/audit.json",
+        "https://github.com/chazillas/factory-first-install/blob/8675e2d7bdb5baefa83bb9eca4111d2974339460/.factory/evidence/recovery-4b-20261215-01/snapshots.ndjson.gz"
+      ],
+      "authorship": "Product Supervisor authored the simulation wrapper, policy, separate replay and cross-check. No human participants.",
+      "blinding": "Model received only decision snapshots. Recommendations frozen before held-out counterfactual evaluation.",
+      "independence": "Disjoint training and test seeds. One decision per month. Separate Python evaluator and JavaScript totals check, same author and simulator.",
+      "sensitivity": "Zero savings at both later closing and shorter recovery priority advantage. Without abstention 96 base cases had urgent delays.",
+      "limitations": [
+        "Two recommendations, neither changed the schedule",
+        "One synthetic generator and two advance options",
+        "No hospital evidence or live staffing data"
+      ],
+      "decision_impact": "Do not prototype this candidate. Return the decision about further discovery to Charles."
     }
   ]
 }
