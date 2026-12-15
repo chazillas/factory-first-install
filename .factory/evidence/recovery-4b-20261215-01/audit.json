@@ -1,0 +1,264 @@
+{
+  "audit": {
+    "base": {
+      "n": 1790,
+      "equal_estimates": 1690,
+      "strict": 29,
+      "policies": {
+        "rule": {
+          "net": 715.3310629819998,
+          "proposed": 606,
+          "urgent_cases": 54,
+          "moved": 216,
+          "strict": 15,
+          "worse": 30,
+          "later": 1687
+        },
+        "ai": {
+          "net": 0,
+          "proposed": 2,
+          "urgent_cases": 0,
+          "moved": 0,
+          "strict": 0,
+          "worse": 0,
+          "later": 0
+        },
+        "positive": {
+          "net": 1377.5549879790003,
+          "proposed": 1292,
+          "urgent_cases": 96,
+          "moved": 299,
+          "strict": 22,
+          "worse": 44,
+          "later": 2385
+        }
+      }
+    },
+    "late": {
+      "n": 1790,
+      "equal_estimates": 1691,
+      "strict": 129,
+      "policies": {
+        "rule": {
+          "net": 873.4573944539999,
+          "proposed": 606,
+          "urgent_cases": 45,
+          "moved": 216,
+          "strict": 48,
+          "worse": 30,
+          "later": 1390
+        },
+        "ai": {
+          "net": 0,
+          "proposed": 2,
+          "urgent_cases": 0,
+          "moved": 0,
+          "strict": 0,
+          "worse": 0,
+          "later": 0
+        },
+        "positive": {
+          "net": 1791.1609171240007,
+          "proposed": 1300,
+          "urgent_cases": 73,
+          "moved": 301,
+          "strict": 82,
+          "worse": 40,
+          "later": 1712
+        }
+      }
+    },
+    "p6": {
+      "n": 1875,
+      "equal_estimates": 1771,
+      "strict": 9,
+      "policies": {
+        "rule": {
+          "net": 225.84507110500005,
+          "proposed": 662,
+          "urgent_cases": 75,
+          "moved": 198,
+          "strict": 7,
+          "worse": 36,
+          "later": 2533
+        },
+        "ai": {
+          "net": 0,
+          "proposed": 3,
+          "urgent_cases": 0,
+          "moved": 0,
+          "strict": 0,
+          "worse": 0,
+          "later": 0
+        },
+        "positive": {
+          "net": 445.43584393700013,
+          "proposed": 1374,
+          "urgent_cases": 80,
+          "moved": 183,
+          "strict": 8,
+          "worse": 35,
+          "later": 2186
+        }
+      }
+    }
+  },
+  "details": [
+    {
+      "seed": 4167,
+      "t": 178,
+      "features": {
+        "hour": 10,
+        "occ": 18,
+        "arrivals": 2,
+        "urgent": 0,
+        "medical": 0,
+        "half": 0,
+        "busyDown": 4,
+        "waitingDown": 11,
+        "occ0.5": 18,
+        "queue0.5": 0,
+        "occ1": 18,
+        "queue1": 0,
+        "over12": 10,
+        "over18": 3,
+        "over22": 0,
+        "over23": 0,
+        "over24": 0,
+        "over25": 0,
+        "over26": 0,
+        "age0": 19.954136400889865,
+        "age1": 19.486203654725244,
+        "age2": 19.09812582577797,
+        "age3": 16.16535640412542,
+        "eta0": 0.8276124487051106,
+        "urgent0": 0,
+        "medical0": 0,
+        "eta1": 0.9625458566302143,
+        "urgent1": 0,
+        "medical1": 0
+      },
+      "baseline_recovery_wait_hours": [
+        3.649446591775387,
+        4.247308631951995
+      ]
+    },
+    {
+      "seed": 4815,
+      "t": 130,
+      "features": {
+        "hour": 10,
+        "occ": 18,
+        "arrivals": 2,
+        "urgent": 0,
+        "medical": 0,
+        "half": 0,
+        "busyDown": 4,
+        "waitingDown": 5,
+        "occ0.5": 18,
+        "queue0.5": 0,
+        "occ1": 18,
+        "queue1": 0,
+        "over12": 13,
+        "over18": 4,
+        "over22": 0,
+        "over23": 0,
+        "over24": 0,
+        "over25": 0,
+        "over26": 0,
+        "age0": 20.817832183119066,
+        "age1": 20.781013950314517,
+        "age2": 20.740668606083986,
+        "age3": 20.7138133419314,
+        "eta0": 0.7978986270540815,
+        "urgent0": 0,
+        "medical0": 0,
+        "eta1": 0.922495456160334,
+        "urgent1": 0,
+        "medical1": 0
+      },
+      "baseline_recovery_wait_hours": [
+        3.924959281830752,
+        6.3602906220646105
+      ]
+    },
+    {
+      "seed": 4867,
+      "t": 120,
+      "features": {
+        "hour": 0,
+        "occ": 18,
+        "arrivals": 3,
+        "urgent": 0,
+        "medical": 3,
+        "half": 0,
+        "busyDown": 0,
+        "waitingDown": 0,
+        "occ0.5": 18,
+        "queue0.5": 0,
+        "occ1": 20,
+        "queue1": 0,
+        "over12": 5,
+        "over18": 5,
+        "over22": 1,
+        "over23": 1,
+        "over24": 1,
+        "over25": 1,
+        "over26": 1,
+        "age0": 29.306371407451792,
+        "age1": 21.9207090672558,
+        "age2": 21.893267408880376,
+        "age3": 21.30154479591819,
+        "eta0": 0.5696216119382314,
+        "urgent0": 0,
+        "medical0": 1,
+        "eta1": 0.7138725108359267,
+        "urgent1": 0,
+        "medical1": 1
+      },
+      "baseline_recovery_wait_hours": [
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 5880,
+      "t": 147,
+      "features": {
+        "hour": 3,
+        "occ": 17,
+        "arrivals": 2,
+        "urgent": 0,
+        "medical": 2,
+        "half": 0,
+        "busyDown": 1,
+        "waitingDown": 0,
+        "occ0.5": 19,
+        "queue0.5": 0,
+        "occ1": 19,
+        "queue1": 0,
+        "over12": 5,
+        "over18": 2,
+        "over22": 1,
+        "over23": 1,
+        "over24": 0,
+        "over25": 0,
+        "over26": 0,
+        "age0": 23.274552025464658,
+        "age1": 20.92170337650724,
+        "age2": 13.84773877362997,
+        "age3": 13.841935219673218,
+        "eta0": 0.5139098230771992,
+        "urgent0": 0,
+        "medical0": 1,
+        "eta1": 0.6722250505271177,
+        "urgent1": 0,
+        "medical1": 1
+      },
+      "baseline_recovery_wait_hours": [
+        0,
+        0
+      ]
+    }
+  ]
+}
