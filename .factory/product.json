@@ -5,7 +5,7 @@
   "current_outcome": {
     "name": "Proactive recovery-bed bottleneck prevention",
     "version": "v1",
-    "status": "Phase 3 synthetic intervention analysis complete. Local workflow validation pending.",
+    "status": "Phase 4A synthetic rehearsal complete. Revise the alert. Phase 4B human workflow validation awaits owner approval.",
     "owner_decision": "Charles selected proactive prevention as the next discovery priority. Retain the history card as a comparison baseline.",
     "commission": "https://github.com/chazillas/factory-first-install/blob/e975a26610eb001aa84a7ad334dce16a6152d6be/.factory/outcomes/proactive-bottleneck-prevention/v1/commission.md",
     "baseline": "https://github.com/chazillas/factory-first-install/blob/ca8f22fed8ce97108983e516455d748447a14742/.factory/outcomes/bed-bottleneck/designer-review/proposed-commission.md",
@@ -57,17 +57,27 @@
       "forecast_evaluation": "https://github.com/chazillas/factory-first-install/blob/8c11f37b54407b14d0f1fc50e519f691fc46bc49/.factory/outcomes/proactive-bottleneck-prevention/v1/forecast-evaluation.md",
       "intervention_discovery": "https://github.com/chazillas/factory-first-install/blob/fc9d7ca62420d61a5d8f21fac3f81232d75ce630/.factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md"
     },
-    "next_question": "Can the recovery lead and placement coordinator verify staffed availability, holds and the downstream service window before arrival, and identify an action that improves on current coordination?",
-    "pending_decision": "Charles to review the proposed two-case workflow walkthrough. Simulator prototyping and engineering require separate approval.",
+    "next_question": "Can staff already verify holds and the receiving window in time on an existing request, and what useful check would the prompt add?",
+    "pending_decision": "Charles to decide whether to authorize a focused Phase 4B walkthrough with one recovery shift lead and one placement coordinator. No outreach, prototype or engineering approved.",
     "engineering_authorized": false,
     "simulator_prototype_authorized": false,
     "discovery_finding": "The same 74% queue forecast led to opposite effects from an earlier recovery start. In 81 individually feasible replays the median net change in waiting was zero. Fourteen reduced total waiting without longer downstream waits or later completion for anyone. Results depended on the next service’s hours and hindsight.",
     "id": "proactive-bottleneck-prevention",
     "original_request": "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/outcomes/proactive-bottleneck-prevention/v1/request.md",
     "unresolved_questions": [
-      "Can the recovery lead and placement coordinator verify staffed availability, holds and the downstream service window before arrival, and identify an action that improves on current coordination?"
+      "Can the recovery lead and placement coordinator verify staffed availability, holds and the downstream service window before arrival, and identify an action that improves on current coordination?",
+      "Can staff already verify holds and the receiving window in time on an existing request, and what useful check would the prompt add?"
     ],
-    "installation_decision": "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/decisions/2026-12-14-rc3.json"
+    "installation_decision": "https://github.com/chazillas/factory-first-install/blob/b8ec882dc5eca05d21706cd8384a0732bcadac37/.factory/decisions/2026-12-14-rc3.json",
+    "phase_4a": {
+      "approval": "https://github.com/chazillas/factory-first-install/blob/fd23c293b3204050b08f6933b516cdd5f0cd5e31/.factory/decisions/2026-12-15-phase-4a.json",
+      "experiment_id": "recovery-4a-20261215-01",
+      "report": "https://github.com/chazillas/factory-first-install/blob/d9e8707b65cb6ba451eac6e6ca0b79f6989361ae/.factory/outcomes/proactive-bottleneck-prevention/v1/phase-4a/rehearsal.md",
+      "verdict": "revise",
+      "authorization": "One synthetic rehearsal completed. No ongoing authority.",
+      "finding": "Both pairs added a receiving-service check. Neither explicitly checked holds or reservations. No unsupported assignment was proposed."
+    },
+    "phase_4b_authorized": false
   },
   "previous_outcomes": [
     {
@@ -176,6 +186,40 @@
       },
       "simulator_prototype_authorized": false,
       "role": "Comparison baseline for proactive prevention. The paper trial retains its separate scoring rules."
+    }
+  ],
+  "experiments": [
+    {
+      "id": "recovery-4a-20261215-01",
+      "outcome_id": "proactive-bottleneck-prevention",
+      "date": "2026-12-15",
+      "protocol_revision": "fd23c293b3204050b08f6933b516cdd5f0cd5e31",
+      "protocol": "https://github.com/chazillas/factory-first-install/blob/fd23c293b3204050b08f6933b516cdd5f0cd5e31/.factory/outcomes/proactive-bottleneck-prevention/v1/phase-4a/protocol.md",
+      "approval": "https://github.com/chazillas/factory-first-install/blob/fd23c293b3204050b08f6933b516cdd5f0cd5e31/.factory/decisions/2026-12-15-phase-4a.json",
+      "evidence_type": "synthetic workflow rehearsal",
+      "status": "completed",
+      "verdict": "revise",
+      "report": "https://github.com/chazillas/factory-first-install/blob/d9e8707b65cb6ba451eac6e6ca0b79f6989361ae/.factory/outcomes/proactive-bottleneck-prevention/v1/phase-4a/rehearsal.md",
+      "evidence": [
+        "https://github.com/chazillas/factory-first-install/blob/061eee8e731619d630a0900f4b208e874c03c0d5/.factory/evidence/recovery-4a-20261215-01/before-reveal.json",
+        "https://github.com/chazillas/factory-first-install/blob/4e1e470a45a3024bb51582b3d6b50ae81540a83d/.factory/evidence/recovery-4a-20261215-01/after-reveal.json",
+        "https://github.com/chazillas/factory-first-install/blob/4e1e470a45a3024bb51582b3d6b50ae81540a83d/.factory/evidence/recovery-4a-20261215-01/independent-score.md"
+      ],
+      "authorship": "Four ChatGPT role simulations and one separate ChatGPT scorer. Product Supervisor facilitated and checked coding.",
+      "independence": "Four fresh contexts, two pairs, one case per pair. Shared model family.",
+      "blinding": "Scoring and outcomes withheld from participants through the locked exchange. Scorer saw pre-reveal replies without outcomes. Facilitator knew outcomes.",
+      "observations": {
+        "expected": 16,
+        "received": 16,
+        "missing": 0
+      },
+      "sensitivity": "If the receiving check is routine, neither pair adds a check and the recommendation changes to stop this message. Fifteen minutes fits before both simulated arrivals. Thirty minutes misses both.",
+      "limitations": [
+        "Same-model role play with identical opening snapshots",
+        "Combined forecast and explicit request",
+        "No staff, verified local data, measured response times or patient effects"
+      ],
+      "decision_impact": "Revise the wording to surface unknown holds and test for duplication before considering a forecast. Human review remains pending."
     }
   ]
 }
