@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "outcome_id": "proactive-bottleneck-prevention",
+  "experiment_id": "recovery-4a-20261215-01",
+  "owner": "Charles",
+  "request": "Great job! I authorize Phase 4A please proceed",
+  "scope": "Synthetic workflow rehearsal only, followed by review of the evidence.",
+  "rationale": "Test the warning and refine the questions for staff before seeking human workflow validation. Equal predicted risk had opposite simulated effects.",
+  "baseline": "f7e8dc731c2de512900390292ff4e54fa3a05918",
+  "protocol": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4a/protocol.md",
+  "limits": "No Phase 4B, staff contact, live intervention, prototype, engineering, deployment, allowance or supervisor change. No standing authority beyond this rehearsal."
+}
