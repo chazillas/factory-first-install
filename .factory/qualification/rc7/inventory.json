@@ -1,0 +1,386 @@
+[
+  {
+    "path": ".factory/authorizations/presenter-link-replacement-1.json",
+    "mode": "100644",
+    "sha": "bddd3acb19700cfd8c936a3e3c0ffceca334905d",
+    "size": 732
+  },
+  {
+    "path": ".factory/decisions/2026-12-14-rc3-continuity.json",
+    "mode": "100644",
+    "sha": "fdb74e67314ca137930bd3b657b369b94b322383",
+    "size": 1297
+  },
+  {
+    "path": ".factory/decisions/2026-12-14-rc3.json",
+    "mode": "100644",
+    "sha": "f39e3a5836b239fcacff165ce5a35a577bc48af0",
+    "size": 1027
+  },
+  {
+    "path": ".factory/decisions/2026-12-15-phase-4a.json",
+    "mode": "100644",
+    "sha": "8dd744be94c3791ce537bde7f7f3f2526471863a",
+    "size": 783
+  },
+  {
+    "path": ".factory/decisions/2026-12-15-phase-4b.json",
+    "mode": "100644",
+    "sha": "74e6c1a98b8b2cdc8d7f114998a36fcf3de9584d",
+    "size": 1585
+  },
+  {
+    "path": ".factory/deliveries/7625866761.json",
+    "mode": "100644",
+    "sha": "5b2cc4be8e67d706c1211728b8c86243a15a708c",
+    "size": 810
+  },
+  {
+    "path": ".factory/deliveries/7625937630.json",
+    "mode": "100644",
+    "sha": "353c9c0beed79be47582ab3d1a44710f33ad4fa7",
+    "size": 3389
+  },
+  {
+    "path": ".factory/deliveries/7627131984.json",
+    "mode": "100644",
+    "sha": "183acf1f645edcc8f2b4b16366dcaee4e1347ba8",
+    "size": 822
+  },
+  {
+    "path": ".factory/deliveries/7627172678.json",
+    "mode": "100644",
+    "sha": "1e0d16081601c8f99c4526088d76873e7c89973f",
+    "size": 822
+  },
+  {
+    "path": ".factory/deliveries/7627689177.json",
+    "mode": "100644",
+    "sha": "84a33786a32f56ee23ea02fbae836715a0df5e71",
+    "size": 822
+  },
+  {
+    "path": ".factory/deliveries/7712523360.json",
+    "mode": "100644",
+    "sha": "bc166201a8a6a0b37f8173e837668fa6aebf5e77",
+    "size": 2015
+  },
+  {
+    "path": ".factory/deliveries/7712580209.json",
+    "mode": "100644",
+    "sha": "5a41fe45c95c0a4d79f903f81421e1852d75fbea",
+    "size": 2909
+  },
+  {
+    "path": ".factory/evidence/rc3-qualification.json",
+    "mode": "100644",
+    "sha": "9323da7ce7dd963cd20c94158e3910b6a0888a58",
+    "size": 7970
+  },
+  {
+    "path": ".factory/evidence/rc3-reporter-49382085270.json",
+    "mode": "100644",
+    "sha": "cf0ca1c895f3f43f032a01c0aecae6d946d3c4a1",
+    "size": 3735
+  },
+  {
+    "path": ".factory/evidence/rc3-synthetic-history-audit.json",
+    "mode": "100644",
+    "sha": "331742f3552d1b6c380a58d7090c297bcdb20482",
+    "size": 3527
+  },
+  {
+    "path": ".factory/evidence/recovery-4a-20261215-01/after-reveal.json",
+    "mode": "100644",
+    "sha": "1700c90227bf94637745ea8f9d1edcfc7e19929d",
+    "size": 2610
+  },
+  {
+    "path": ".factory/evidence/recovery-4a-20261215-01/before-reveal.json",
+    "mode": "100644",
+    "sha": "554ab1b7352454f24d5a3226ae646e9e4d86e0bf",
+    "size": 6802
+  },
+  {
+    "path": ".factory/evidence/recovery-4a-20261215-01/independent-score.md",
+    "mode": "100644",
+    "sha": "20b12376a38ee3b9a1edba19369829fe86e0b34e",
+    "size": 1639
+  },
+  {
+    "path": ".factory/evidence/recovery-4b-20261215-01/audit.json",
+    "mode": "100644",
+    "sha": "a1c01c9ef3686d70d57bcef4464a65071657f8f3",
+    "size": 5759
+  },
+  {
+    "path": ".factory/evidence/recovery-4b-20261215-01/lock.json",
+    "mode": "100644",
+    "sha": "293108f279fc49b610e0af108712302b096584c4",
+    "size": 1347
+  },
+  {
+    "path": ".factory/evidence/recovery-4b-20261215-01/locked.csv",
+    "mode": "100644",
+    "sha": "badc344844d5afec35228a805cd63b14ee36eaa1",
+    "size": 827444
+  },
+  {
+    "path": ".factory/evidence/recovery-4b-20261215-01/metrics.json",
+    "mode": "100644",
+    "sha": "258c1512b4f0d266346644e8a8deb5b1bb850057",
+    "size": 16911
+  },
+  {
+    "path": ".factory/evidence/recovery-4b-20261215-01/outcomes.csv",
+    "mode": "100644",
+    "sha": "45d6cf0f79f7bd99643589004889bc66bb7ddb18",
+    "size": 340729
+  },
+  {
+    "path": ".factory/evidence/recovery-4b-20261215-01/snapshots.ndjson.gz",
+    "mode": "100644",
+    "sha": "40a616ff63c57bbffaaa85588a09c6fe5b4b194c",
+    "size": 212359
+  },
+  {
+    "path": ".factory/installation.json",
+    "mode": "100644",
+    "sha": "905828e65b2643b728ea69cf9541099385830f10",
+    "size": 12333
+  },
+  {
+    "path": ".factory/outcomes/bed-bottleneck/designer-review/assignment.md",
+    "mode": "100644",
+    "sha": "02498d7959400696a0b65aa865aad61fcc62be89",
+    "size": 1700
+  },
+  {
+    "path": ".factory/outcomes/bed-bottleneck/designer-review/proposed-commission.md",
+    "mode": "100644",
+    "sha": "a297ad9a95049e909af5dcf9c9f2843a5ad8c551",
+    "size": 4031
+  },
+  {
+    "path": ".factory/outcomes/bed-bottleneck/designer-review/response.md",
+    "mode": "100644",
+    "sha": "42672a0f3e1e3e2d2a8b806fe3a6424b2d812db7",
+    "size": 4458
+  },
+  {
+    "path": ".factory/outcomes/bed-bottleneck/v1/proposal.md",
+    "mode": "100644",
+    "sha": "6589c5711afbdfd44db71d58184e44d00b310af0",
+    "size": 2683
+  },
+  {
+    "path": ".factory/outcomes/bed-bottleneck/v1/request.md",
+    "mode": "100644",
+    "sha": "6a219c2f76e8d8e2f34fd72724e8460b308a9443",
+    "size": 229
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/commission.md",
+    "mode": "100644",
+    "sha": "4fed8f2c54bf368a2418755d1b8aeff76c4e6090",
+    "size": 4101
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/first-replay.md",
+    "mode": "100644",
+    "sha": "7aec5aaa349376c12d46d01b0fc01f4a0f7b6afe",
+    "size": 5082
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/forecast-evaluation.md",
+    "mode": "100644",
+    "sha": "2139e382642d7071d56c7096b57f69a142fa2582",
+    "size": 11418
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/intervention-discovery.md",
+    "mode": "100644",
+    "sha": "a00b51acb1752cc9585bb742d9c42ad3c5953b88",
+    "size": 11272
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4a/protocol.md",
+    "mode": "100644",
+    "sha": "6067ed3f216c90ce1da4291b8cb25580d88f4f32",
+    "size": 5835
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4a/rehearsal.md",
+    "mode": "100644",
+    "sha": "e108865bdd1055062b0999a27c8d44bac41c1eaa",
+    "size": 7631
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/audit.mjs",
+    "mode": "100644",
+    "sha": "0a997ff11a6b8171f7a1d1031c16c15b7ffa8659",
+    "size": 2589
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/choose.py",
+    "mode": "100644",
+    "sha": "852ddfb24e69ecd0444817182389a314eaa371f0",
+    "size": 2812
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/generate.mjs",
+    "mode": "100644",
+    "sha": "b35fa2e116ca4eb8a295094401c1c908d0e1cfe1",
+    "size": 5625
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/protocol.md",
+    "mode": "100644",
+    "sha": "a286fbbba6343672634f68465a48a0b6d592d106",
+    "size": 6809
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/replay.py",
+    "mode": "100644",
+    "sha": "e3dfb0b34b48fdfde2b0a296a17205cdf856c146",
+    "size": 3904
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/reproduce.md",
+    "mode": "100644",
+    "sha": "b3ffbc5003da7a78bc1a0a088cc1d4a97b092986",
+    "size": 4453
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/results.md",
+    "mode": "100644",
+    "sha": "4ad252cc311639a694703e1e22d555ab33d35d84",
+    "size": 9952
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/phase-4b/summarize.py",
+    "mode": "100644",
+    "sha": "99d47a5bf23b29c568a8d9fe51488fd353c72413",
+    "size": 3184
+  },
+  {
+    "path": ".factory/outcomes/proactive-bottleneck-prevention/v1/request.md",
+    "mode": "100644",
+    "sha": "6164f8672c843ed7bae134e97db13326f056bdb2",
+    "size": 418
+  },
+  {
+    "path": ".factory/product.json",
+    "mode": "100644",
+    "sha": "8ea4a98cf31eb11fbc86b59b0623267e281f0266",
+    "size": 18883
+  },
+  {
+    "path": ".factory/qualification/rc3-final.md",
+    "mode": "100644",
+    "sha": "589a72e8b739948c712bb9f52a865ddbdffe8c10",
+    "size": 5620
+  },
+  {
+    "path": ".factory/qualification/workspace-sandbox-48824984241.json",
+    "mode": "100644",
+    "sha": "6afc1d3cb93012a2d130fab3a91c74be9973d222",
+    "size": 1095
+  },
+  {
+    "path": ".factory/scripts/readiness.py",
+    "mode": "100644",
+    "sha": "8bfbb92dceece6b62e223bcd32013613657af5ea",
+    "size": 5654
+  },
+  {
+    "path": ".factory/scripts/reconcile.py",
+    "mode": "100644",
+    "sha": "d7333f00f77fbf89d6d546b384f63e9a3b4d3126",
+    "size": 1741
+  },
+  {
+    "path": ".factory/specialists.json",
+    "mode": "100644",
+    "sha": "01c27d058d001b68a53947f2d01871925a116875",
+    "size": 1337
+  },
+  {
+    "path": ".factory/supervisor.json",
+    "mode": "100644",
+    "sha": "9c007e192e09cdb07719dbc72c261a48ed232523",
+    "size": 5820
+  },
+  {
+    "path": ".factory/upgrades/v0.1.0-rc.3-to-v0.1.0-rc.5.json",
+    "mode": "100644",
+    "sha": "f81773a28476df18a17f7a5770c1b9cf20e97080",
+    "size": 11754
+  },
+  {
+    "path": ".factory/verdicts/1492781449-48811554853-1.json",
+    "mode": "100644",
+    "sha": "0a912beed713e8501bf49b242ce035f2d509c8a4",
+    "size": 1286
+  },
+  {
+    "path": ".factory/verdicts/1492781449-48824810128-1.json",
+    "mode": "100644",
+    "sha": "a7b98bd805ab35017af0b71a1cf6348c8c3e225a",
+    "size": 1500
+  },
+  {
+    "path": ".factory/verdicts/1492781449-48824984241-1.json",
+    "mode": "100644",
+    "sha": "348449eb3ed04ec0d5081f90e481c6cab18ec802",
+    "size": 1424
+  },
+  {
+    "path": ".factory/verdicts/1492781449-48828086996-1.json",
+    "mode": "100644",
+    "sha": "cc6547532f10539e39ba7271385c92dc69326c46",
+    "size": 1563
+  },
+  {
+    "path": ".gitattributes",
+    "mode": "100644",
+    "sha": "dfe0770424b2a19faf507a501ebfc23be8f54e7b",
+    "size": 66
+  },
+  {
+    "path": ".github/workflows/factory-install.yml",
+    "mode": "100644",
+    "sha": "c229b310a1783df5e3002c90f272515a99f0bb69",
+    "size": 1307
+  },
+  {
+    "path": ".github/workflows/factory-readiness.yml",
+    "mode": "100644",
+    "sha": "4c0b5801f715927f1461a2ae54d95ff931648c6d",
+    "size": 1227
+  },
+  {
+    "path": ".github/workflows/guided-simulator.yml",
+    "mode": "100644",
+    "sha": "e78420bbccccb6001d08e1fcbd668d0c1d03c985",
+    "size": 2504
+  },
+  {
+    "path": ".github/workflows/hosted-repair.yml",
+    "mode": "100644",
+    "sha": "731c2f01c00d7a0c515b4e0a637e16c6e3e97726",
+    "size": 8868
+  },
+  {
+    "path": ".github/workflows/supervisor-receipt.yml",
+    "mode": "100644",
+    "sha": "c09d1b3210d94234e0a01bbb30861263e7e2c112",
+    "size": 2438
+  },
+  {
+    "path": "README.md",
+    "mode": "100644",
+    "sha": "47fe84f03f6df84c80806bdc5291f90340528925",
+    "size": 25
+  }
+]
