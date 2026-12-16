@@ -1,0 +1,45 @@
+{
+  "repository_id": 1492781449,
+  "claim": "refs/heads/factory-claims/presenter-link-replacement-1",
+  "original": "449e330cb7bf29be0157208c6a87c8247cf3a32c",
+  "status": "completed",
+  "terminated": true,
+  "run": 48828086996,
+  "attempt": 1,
+  "source": "https://api.github.com/repos/chazillas/factory-first-install/actions/runs/48828086996/attempts/1/jobs",
+  "verified_at_revision": "800bcb88d45a69f65ebb817f81055500a9c591a0",
+  "verdict": ".factory/verdicts/1492781449-48828086996-1.json",
+  "jobs": [
+    {
+      "id": 150134717798,
+      "name": "baseline",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150135634676,
+      "name": "claim",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150135782848,
+      "name": "repair",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150136257192,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 150137219532,
+      "name": "stage",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "scope": "Administrative reconciliation of terminal GitHub jobs. No remaining repair allowance or new grant."
+}
